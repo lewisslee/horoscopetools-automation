@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+ <title id="title">Four example angular separations</title>
+ <desc id="desc">Four circles show one point at the top and another at zero, ninety, one hundred twenty, and one hundred eighty degrees around the circle. The positions are illustrative, not a birth chart.</desc>
+ <rect width="960" height="340" rx="26" fill="#f5f4fb"/>
+ <g fill="none" stroke="#a8acc9" stroke-width="3"><circle cx="120" cy="140" r="85"/><circle cx="360" cy="140" r="85"/><circle cx="600" cy="140" r="85"/><circle cx="840" cy="140" r="85"/></g>
+ <g stroke="#625c9c" stroke-width="5" stroke-linecap="round"><line x1="120" y1="140" x2="120" y2="55"/><line x1="360" y1="140" x2="360" y2="55"/><line x1="360" y1="140" x2="445" y2="140"/><line x1="600" y1="140" x2="600" y2="55"/><line x1="600" y1="140" x2="673.6" y2="182.5"/><line x1="840" y1="140" x2="840" y2="55"/><line x1="840" y1="140" x2="840" y2="225"/></g>
+ <g fill="#d67e65"><circle cx="120" cy="55" r="8"/><circle cx="360" cy="55" r="8"/><circle cx="445" cy="140" r="8"/><circle cx="600" cy="55" r="8"/><circle cx="673.6" cy="182.5" r="8"/><circle cx="840" cy="55" r="8"/><circle cx="840" cy="225" r="8"/></g>
+ <g text-anchor="middle" font-family="Arial,sans-serif" fill="#292f49"><text x="120" y="265" font-size="22">Conjunction</text><text x="360" y="265" font-size="22">Square</text><text x="600" y="265" font-size="22">Trine</text><text x="840" y="265" font-size="22">Opposition</text><text x="120" y="294" font-size="18">0°</text><text x="360" y="294" font-size="18">90°</text><text x="600" y="294" font-size="18">120°</text><text x="840" y="294" font-size="18">180°</text></g>
+ <text x="480" y="325" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#5b6379">Illustrative geometry · not actual planetary positions</text>
+</svg>
