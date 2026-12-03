@@ -287,7 +287,7 @@ def build_page(s, c):
     b.append(P("A useful tell: <strong>if you don't recognise the sign description</strong>, don't "
                "fight it. Check the real chart instead of guessing."))
     b.append('<div class="cta-row" style="justify-content:flex-start;margin-top:8px">'
-             '<a class="btn" href="/natal-chart.html">Open Free Natal Chart</a></div></section>')
+             '<a class="btn" href="/natal-chart">Open Free Natal Chart</a></div></section>')
 
     # FAQ
     b.append(f'<section id="faq"><span class="eyebrow">10 — FAQ</span>'
@@ -331,7 +331,7 @@ def build_page(s, c):
   <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
-    <a class="hide-s" href="/natal-chart.html">Natal Chart</a>
+    <a class="hide-s" href="/natal-chart">Natal Chart</a>
     <a class="hide-s" href="/index.html#life">Life Path</a>
     <a class="hide-s" href="/index.html#tarot">Tarot</a>
   </nav>
@@ -356,7 +356,7 @@ def build_page(s, c):
     </dl>
     <div class="cta-row">
       <a class="btn" href="/horoscope/{s['slug']}/daily/">Today's {n} Horoscope</a>
-      <a class="btn ghost" href="/natal-chart.html">Check My Real Chart</a>
+      <a class="btn ghost" href="/natal-chart">Check My Real Chart</a>
     </div>
   </div></header>
   <nav class="jump" aria-label="Section navigation"><div class="wrap jump-in">{jump}</div></nav>
@@ -371,7 +371,7 @@ def build_page(s, c):
       <p>Free, private tools for astrology, numerology and tarot — a calm space for self-discovery and reflection.</p>
     </div>
     <div class="foot-col"><h4>Tools</h4>
-      <a href="/natal-chart.html">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
+      <a href="/natal-chart">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
       <a href="/index.html#sun">Sun Sign</a><a href="/index.html#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Zodiac</h4>
       <a href="/zodiac-signs/">All 12 Signs</a>

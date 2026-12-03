@@ -124,7 +124,7 @@ page = f"""<!DOCTYPE html>
   <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
-    <a class="hide-s" href="/natal-chart.html">Natal Chart</a>
+    <a class="hide-s" href="/natal-chart">Natal Chart</a>
     <a class="hide-s" href="/index.html#life">Life Path</a>
     <a class="hide-s" href="/index.html#tarot">Tarot</a>
   </nav>
@@ -143,7 +143,7 @@ page = f"""<!DOCTYPE html>
       full guide — all on this page.</p>
     <div class="cta-row">
       <a class="btn" href="#all">Jump to all 12</a>
-      <a class="btn ghost" href="/natal-chart.html">Find My Real Sign</a>
+      <a class="btn ghost" href="/natal-chart">Find My Real Sign</a>
     </div>
   </div></header>
 
@@ -215,7 +215,7 @@ page = f"""<!DOCTYPE html>
         the real answer, including which sign was actually rising on the eastern horizon at that
         moment — usually a better description of how you operate than the Sun sign is.</p>
       <div class="cta-row" style="justify-content:flex-start;margin-top:8px">
-        <a class="btn" href="/natal-chart.html">Open Free Natal Chart</a></div>
+        <a class="btn" href="/natal-chart">Open Free Natal Chart</a></div>
     </section>
 
     <section id="faq">
@@ -233,7 +233,7 @@ page = f"""<!DOCTYPE html>
       <p>Free, private tools for astrology, numerology and tarot — a calm space for self-discovery and reflection.</p>
     </div>
     <div class="foot-col"><h4>Tools</h4>
-      <a href="/natal-chart.html">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
+      <a href="/natal-chart">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
       <a href="/index.html#sun">Sun Sign</a><a href="/index.html#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Zodiac</h4>
       <a href="/zodiac-signs/">All 12 Signs</a><a href="/zodiac-signs/aries/">Aries</a>

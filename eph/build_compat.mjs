@@ -212,7 +212,7 @@ function footBar() {
       <p>Free, private tools for astrology, numerology and tarot — a calm space for self-discovery and reflection.</p>
     </div>
     <div class="foot-col"><h4>Tools</h4>
-      <a href="/zodiac-signs/">Zodiac Signs</a><a href="/natal-chart.html">Natal Chart</a>
+      <a href="/zodiac-signs/">Zodiac Signs</a><a href="/natal-chart">Natal Chart</a>
       <a href="/index.html#life">Life Path Number</a><a href="/index.html#sun">Sun Sign</a>
       <a href="/index.html#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Compatibility</h4>
@@ -302,7 +302,7 @@ function pairPage(a, b, pos) {
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
     <a class="hide-s" href="/compatibility/">Compatibility</a>
-    <a class="hide-s" href="/natal-chart.html">Natal Chart</a>
+    <a class="hide-s" href="/natal-chart">Natal Chart</a>
     <a class="hide-s" href="/zodiac-signs/${lower(a)}/">${a}</a>
   </nav></div></div>
 <main>
@@ -327,7 +327,7 @@ function pairPage(a, b, pos) {
       </div>
     </div>
     <div class="cta-row">
-      <a class="btn" href="/natal-chart.html?a=${lower(a)}&b=${lower(b)}">Get the Real Synastry</a>
+      <a class="btn" href="/natal-chart?a=${lower(a)}&b=${lower(b)}">Get the Real Synastry</a>
       <a class="btn ghost" href="/compatibility/${lower(a)}/">All ${a} pairings</a>
     </div>
   </div></header>
@@ -466,7 +466,7 @@ function singlePage(name, pos) {
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
     <a class="hide-s" href="/compatibility/">Compatibility</a>
-    <a class="hide-s" href="/natal-chart.html">Natal Chart</a>
+    <a class="hide-s" href="/natal-chart">Natal Chart</a>
     <a class="hide-s" href="/zodiac-signs/${slug}/">${name}</a>
   </nav></div></div>
 <main>
@@ -491,7 +491,7 @@ function singlePage(name, pos) {
     </dl>
     <div class="cta-row">
       <a class="btn" href="#matrix">See the matrix</a>
-      <a class="btn ghost" href="/natal-chart.html?sign=${slug}">Get My Real Chart</a>
+      <a class="btn ghost" href="/natal-chart?sign=${slug}">Get My Real Chart</a>
     </div>
   </div></header>
 
@@ -548,7 +548,7 @@ function singlePage(name, pos) {
       </div>
       <p>What this method deliberately does not claim: that a score predicts whether a relationship will work. It describes structure, not outcome. For the specific version, you need two real charts.</p>
       <div class="cta-row" style="justify-content:flex-start;margin-top:8px">
-        <a class="btn" href="/natal-chart.html?sign=${slug}">Open Free Natal Chart</a></div>
+        <a class="btn" href="/natal-chart?sign=${slug}">Open Free Natal Chart</a></div>
     </section>
 
     <section id="faq">
@@ -607,7 +607,7 @@ function indexPage(pos) {
   <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a><a href="/compatibility/">Compatibility</a>
-    <a class="hide-s" href="/natal-chart.html">Natal Chart</a></nav></div></div>
+    <a class="hide-s" href="/natal-chart">Natal Chart</a></nav></div></div>
 <main>
   <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
     <a href="/index.html">Home</a><span>/</span>

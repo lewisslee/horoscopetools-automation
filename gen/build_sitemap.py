@@ -19,7 +19,7 @@ for sign in SIGNS:
     PAGES.append((f"/compatibility/{sign}/", "0.7", "monthly"))
 for first, second in itertools.combinations(SIGNS, 2):
     PAGES.append((f"/compatibility/{first}-{second}/", "0.6", "monthly"))
-PAGES.append(("/natal-chart.html", "0.9", "monthly"))
+PAGES.append(("/natal-chart", "0.9", "monthly"))
 # Static editorial route: keep the freshly published Sagittarius guide explicit until the next full sitemap build confirms source discovery.
 PAGES.append(("/guides/chiron-in-sagittarius/", "0.7", "monthly"))
 
@@ -39,7 +39,7 @@ PAGES = [page for page in PAGES if not (page[0] in seen or seen.add(page[0]))]
 
 xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for loc, priority, frequency in PAGES:
-    xml.extend(["  <url>", f"    <loc>{SITE}{loc}</loc>", f"    <lastmod>{DATE}</lastmod>", f"    <changefreq>{frequency}</changefreq>", f"    <priority>{priority}</priority>", "  </url>"])
+    xml.extend(["  <url>", f"    <loc>{SITE}{loc}</loc>", f"    <changefreq>{frequency}</changefreq>", f"    <priority>{priority}</priority>", "  </url>"])
 xml.extend(["</urlset>", ""])
 out = os.path.join(ROOT, "sitemap.xml")
 with open(out, "w", encoding="utf-8") as handle:

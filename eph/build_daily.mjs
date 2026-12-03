@@ -186,7 +186,7 @@ ${JSON.stringify(ld, null, 2)}
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
     <a class="hide-s" href="/zodiac-signs/${slug}/">${sign}</a>
-    <a class="hide-s" href="/natal-chart.html">Natal Chart</a>
+    <a class="hide-s" href="/natal-chart">Natal Chart</a>
     <a class="hide-s" href="/index.html#tarot">Tarot</a>
   </nav>
 </div></div>
@@ -213,7 +213,7 @@ ${JSON.stringify(ld, null, 2)}
     </dl>
 
     <div class="cta-row">
-      <a class="btn" href="/natal-chart.html?sign=${slug}">Get My Full Reading</a>
+      <a class="btn" href="/natal-chart?sign=${slug}">Get My Full Reading</a>
       <a class="btn ghost" href="/zodiac-signs/${slug}/">${sign} Profile</a>
     </div>
     <p style="margin-top:14px;font-size:.78rem;color:var(--muted-2)">
@@ -256,7 +256,7 @@ ${JSON.stringify(ld, null, 2)}
         `Use this page as a prompt to notice what you are actually doing today, not as an instruction.</p>
       </div>
       <div class="cta-row" style="justify-content:flex-start;margin-top:8px">
-        <a class="btn" href="/natal-chart.html?sign=${slug}">Open Free Natal Chart</a>
+        <a class="btn" href="/natal-chart?sign=${slug}">Open Free Natal Chart</a>
       </div>
     </section>
 
@@ -283,7 +283,7 @@ ${JSON.stringify(ld, null, 2)}
       <p>Free, private tools for astrology, numerology and tarot — a calm space for self-discovery and reflection.</p>
     </div>
     <div class="foot-col"><h4>Tools</h4>
-      <a href="/natal-chart.html">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
+      <a href="/natal-chart">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
       <a href="/index.html#sun">Sun Sign</a><a href="/index.html#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Zodiac</h4>
       <a href="/zodiac-signs/">All 12 Signs</a><a href="/zodiac-signs/aries/">Aries</a>

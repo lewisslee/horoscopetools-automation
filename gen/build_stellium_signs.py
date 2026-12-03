@@ -112,14 +112,14 @@ def render(slug, d):
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="https://horoscopetools.com/stellium/{slug}/">
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="https://horoscopetools.com/stellium/{slug}/"><meta property="og:type" content="article">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NM5CK35NXE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-NM5CK35NXE');</script><style>{CSS}</style></head>
-<body><header class="wrap nav"><a class="brand" href="/">HOROSCOPE TOOLS</a><nav class="navlinks"><a href="/">Home</a><a href="/zodiac-signs/">Zodiac Signs</a><a href="/natal-chart.html">Natal Chart</a><a href="/compatibility/">Compatibility</a></nav></header>
+<body><header class="wrap nav"><a class="brand" href="/">HOROSCOPE TOOLS</a><nav class="navlinks"><a href="/">Home</a><a href="/zodiac-signs/">Zodiac Signs</a><a href="/natal-chart">Natal Chart</a><a href="/compatibility/">Compatibility</a></nav></header>
 <section class="wrap hero"><div class="eyebrow">Stellium Guide · {d['name']}</div><h1>{escape(title)}</h1><div class="verdict"><b>VERDICT</b><p>{d['verdict']}</p></div><p class="meta">Published September 29, 2026 · Educational astrology guide</p></section>
 <main class="wrap"><h2>{d['question']}</h2><p>{d['answer']}</p>
 <h2>A real question behind the stereotype</h2><blockquote>“{d['quote']}”<cite><a href="{d['url']}" rel="nofollow noopener">{d['source']}</a></cite></blockquote>
 <h2>Read the planets, not just the sign</h2><p>{d['planets']}</p>
-<h2>A useful test</h2><p>{d['test']}</p><a class="cta" href="/natal-chart.html">Check my birth chart</a>
+<h2>A useful test</h2><p>{d['test']}</p><a class="cta" href="/natal-chart">Check my birth chart</a>
 <h2>One claim to reject</h2><p>{d['myth']}</p>
-</main><footer><div class="wrap"><div class="footerlinks"><a href="/">Home</a><a href="/zodiac-signs/">Zodiac Signs</a><a href="/natal-chart.html">Natal Chart</a><a href="/compatibility/">Compatibility</a></div><p>© 2026 HoroscopeTools. Astrology is for reflection and entertainment.</p></div></footer></body></html>'''
+</main><footer><div class="wrap"><div class="footerlinks"><a href="/">Home</a><a href="/zodiac-signs/">Zodiac Signs</a><a href="/natal-chart">Natal Chart</a><a href="/compatibility/">Compatibility</a></div><p>© 2026 HoroscopeTools. Astrology is for reflection and entertainment.</p></div></footer></body></html>'''
 
 for slug, data in DATA.items():
     target = ROOT / "site" / "stellium" / slug / "index.html"
