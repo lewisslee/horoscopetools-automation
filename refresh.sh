@@ -39,9 +39,6 @@ echo "▸ 准备 build/"
 rm -rf "$BUILD"
 mkdir -p "$BUILD"
 cp -r "$SRC/." "$BUILD/"
-# 星座内容源：build.py 需要它来生成 zodiac-signs/
-mkdir -p "$BUILD/gen/content"
-cp -r "$HERE/gen/content/." "$BUILD/gen/content/"
 # build_hub.py / build.py 从已生成的星座页取 CSS
 mkdir -p "$BUILD/zodiac-signs"
 
