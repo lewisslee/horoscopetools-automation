@@ -6,6 +6,11 @@ console.log('页面'.padEnd(30),'schema  锚点  符号  内部链接  字数');
 for (const d of dirs) {
   const f = `${R}/${d}/daily/index.html`;
   const h = readFileSync(f,'utf8');
+  const published = h.replace(/<script(?![^>]*type="application\/ld\+json")[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, '');
+  if (/\b(?:undefined|NaN)\b|local preview/i.test(published)) {
+    console.error(`Invalid published text or structured data in ${f}`);
+    ok = false;
+  }
   let sc='—';
   try {
     const blocks = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));

@@ -262,7 +262,7 @@ def build_page(s, c):
                        f'<span class="pl">{lb}</span></span></a>')
         return "".join(out)
     gl = ["Same element · easiest", "Same element · most freedom", "Mirror · deep but static"]
-    pl_ = [f"Opposite · magnetic tension", "Water · different logic", "Cardinal · direct vs. measured"]
+    pl_ = [f"Opposite · magnetic tension", f'{BY_SLUG[slugify_name(c["compat_push"][1])]["element"]} · different logic', "Cardinal · direct vs. measured"]
     b.append(f'<section id="compatibility"><span class="eyebrow">08 — Compatibility</span>'
              f'<h2>{n} compatibility</h2>')
     b.append(P(f"Compatibility here means <em>ease of understanding</em>, not likelihood of "

@@ -1,7 +1,7 @@
 // 生成 12 个 /horoscope/{sign}/daily/ 页面
 // 构建期算真值烘焙进 HTML（可被抓取），客户端再实时重算（永不过期）
 import { positionsAt, SIGNS, GLYPH, planetOrder } from './transits.mjs';
-import { topTransits, headline, planetNote, ORB, ELEMENT_OF, MODALITY } from './reading.mjs';
+import { topTransits, headline, planetNote, ELEMENT_OF, MODALITY } from './reading.mjs';
 import { readFileSync, writeFileSync, mkdirSync } from 'fs';
 import { join } from 'path';
 
@@ -41,21 +41,20 @@ const ELEMENT_NOTE = {
 
 // 单个行运的叙述
 function transitLine(t) {
-  const orb = ORB(t);
-  const tight = orb === 'tight' ? 'tight' : orb === 'close' ? 'close' : 'wide';
   const lead = {
     in:        `${t.glyph} <strong>${t.name}</strong> ${t.label} ${t.name === 'Sun' ? 'your' : 'your'} sign's space`,
     opposition:`${t.glyph} <strong>${t.name}</strong> ${t.label} your sign directly`,
     square:    `${t.glyph} <strong>${t.name}</strong> ${t.label} your sign at right angles`,
     sextile:   `${t.glyph} <strong>${t.name}</strong> ${t.label} from a helpful angle`,
-    semi:      `${t.glyph} <strong>${t.name}</strong> ${t.label} your sign by a few degrees`,
+    trine:     `${t.glyph} <strong>${t.name}</strong> ${t.label} your sign`,
+    semi:      `${t.glyph} <strong>${t.name}</strong> ${t.label} your sign`,
     quincunx:  `${t.glyph} <strong>${t.name}</strong> ${t.label}, and you will misread it`,
     far:       `${t.glyph} <strong>${t.name}</strong> is ${t.label}`,
   }[t.kind];
   return {
     head: lead,
-    body: `${t.why} A ${tight} orb. In this transit ${t.name} governs ${planetNote(t.name)}.`,
-    weight: t.score, kind: t.kind, orb,
+    body: `${t.why} In this transit ${t.name} is associated with ${planetNote(t.name)}.`,
+    weight: t.score, kind: t.kind,
   };
 }
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -65,7 +64,7 @@ function faq(sign, pos, t) {
   return [
     { q: `What is ${sign} horoscope for ${DATE_ISO}?`,
       a: `The Sun is in ${sun.sign} at ${sun.degInSign.toFixed(0)}° and the Moon is in ${moon.sign} at ${moon.degInSign.toFixed(0)}°. ` +
-         `The most active ${sign} transit today is ${t[0].name} in ${t[0].sign}, ${t[0].label} the sign at a ${t[0].orb} orb. ` +
+         `A highlighted ${sign} transit is ${t[0].name} in ${t[0].sign}, ${t[0].label} the sign. This is a sign-based relationship, not an exact aspect to a natal planet. ` +
          `These positions are computed from an ephemeris, not written by hand, and they are the same for everyone reading this page.` },
     { q: `What sign is the Moon in on ${DATE_ISO}?`,
       a: `The Moon is in ${moon.sign} at ${moon.degInSign.toFixed(1)}°. The Moon moves roughly 12 to 13 degrees a day, so it changes sign every two to three days — ` +
@@ -130,7 +129,7 @@ function build(slug, sign, idx, pos) {
       <p><strong>${l.head}</strong>. ${l.body}</p>
     </div>`).join('');
 
-  const faqHtml = faq(sign, pos, lines).map(f =>
+  const faqHtml = faq(sign, pos, ts).map(f =>
     `<div class="faq-item"><p class="faq-q">${esc(f.q)}</p><p class="faq-a">${f.a}</p></div>`).join('');
 
   const ld = {
@@ -148,7 +147,7 @@ function build(slug, sign, idx, pos) {
         author:{'@type':'Organization', name:'Horoscope Tools'},
         publisher:{'@type':'Organization', name:'Horoscope Tools'},
         mainEntityOfPage:`${SITE}/horoscope/${slug}/daily/`},
-      { '@type':'FAQPage', mainEntity: faq(sign, pos, lines).map(f =>
+      { '@type':'FAQPage', mainEntity: faq(sign, pos, ts).map(f =>
         ({'@type':'Question', name:f.q, acceptedAnswer:{'@type':'Answer', text:f.a}})) },
     ],
   };
@@ -249,7 +248,7 @@ ${JSON.stringify(ld, null, 2)}
       <span class="eyebrow">03 — How to read it</span>
       <h2>What this actually means for ${sign}</h2>
       <p>${esc(ELEMENT_NOTE[el])}</p>
-      <p>Today's strongest ${sign} contact is <strong>${ts[0].name} in ${ts[0].sign}</strong>, ${ts[0].label} your sign at a ${ts[0].orb} orb. It governs ${planetNote(ts[0].name)}. If you want to know whether this is operating through your Sun sign or something else, the answer is usually in your Moon or your Ascendant — and both are on the chart, not on this page.</p>
+      <p>Today's highlighted ${sign} transit is <strong>${ts[0].name} in ${ts[0].sign}</strong>, ${ts[0].label} your sign. This is a sign-based comparison, not an exact aspect to a natal planet. In astrology it is associated with ${planetNote(ts[0].name)}.</p>
       <div class="callout">
         <p><strong>The honest version</strong></p>
         <p>The positions above are astronomical fact. The meaning you attach to them is tradition, not science. ` +

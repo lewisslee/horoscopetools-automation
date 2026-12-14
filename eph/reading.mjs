@@ -27,13 +27,7 @@ const PLANET_NOTE = {
   Pluto:  'power, compulsion and the thing underneath you cannot quite name',
 };
 
-const DEGREE_PHRASE = (d) => {
-  if (d < 3)  return 'and has only just entered it';
-  if (d < 7)  return 'and is applying strongly';
-  if (d < 14) return 'and is applying';
-  if (d < 21) return 'and is already separating';
-  return 'and is deep in it';
-};
+const DEGREE_PHRASE = () => 'within that sign';
 
 /**
  * 判定某颗行星与目标星座的关系。
@@ -66,12 +60,12 @@ export function relation(planet, pos, targetIdx) {
       why: `It reaches ${pos.sign} by sextile ${DEGREE_PHRASE(deg)} — a low-effort opening.` };
   }
   if (d === 1 || d === 11) {
-    return { weight: 58, kind: 'semi', label: 'is in a friendly aspect',
+    return { weight: 58, kind: 'semi', label: 'is in a sign adjacent to',
       why: `It sits beside ${pos.sign} ${DEGREE_PHRASE(deg)} — background support, nothing dramatic.` };
   }
   if (d === 4 || d === 8) {
-    return { weight: 54, kind: 'semi', label: 'is in a workable aspect',
-      why: `It connects to ${pos.sign} by semisextile ${DEGREE_PHRASE(deg)} — indirect but usable.` };
+    return { weight: 54, kind: 'trine', label: 'is in a sign trine to',
+      why: `Its sign, ${pos.sign}, has a trine-by-sign relationship with the target sign. This does not establish an exact aspect to a natal planet.` };
   }
   if (d === 5 || d === 7) {
     return { weight: 46, kind: 'quincunx', label: 'is out of phase',

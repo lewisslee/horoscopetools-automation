@@ -885,7 +885,10 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
       var m=+document.getElementById('smonth').value, d=+document.getElementById('sday').value, e=document.getElementById('sunErr');
       e.textContent='';
       if(!d||d<1||d>31){ e.textContent='Please enter a valid day (1-31).'; return; }
-      var s=SIGNS.find(function(x){(m===x.from[0]&&d>=x.from[1])||(m===x.to[0]&&d<=x.to[1])});
+      var maxDay=[31,29,31,30,31,30,31,31,30,31,30,31][m-1];
+      if(!maxDay||d>maxDay){ e.textContent='Please enter a valid month and day.'; return; }
+      var md=m*100+d;
+      var s=SIGNS.find(function(x){return md>=x.from[0]*100+x.from[1]&&md<=x.to[0]*100+x.to[1]});
       if(!s){ e.textContent='Invalid date.'; return; }
       document.getElementById('sunName').textContent=s.n;
       document.getElementById('sunDates').textContent='Dates: '+s.from[0]+'/'+s.from[1]+' – '+s.to[0]+'/'+s.to[1];
