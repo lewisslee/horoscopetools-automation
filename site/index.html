@@ -284,6 +284,12 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
 .crumb{font-size:.85rem;color:var(--muted);text-align:center;margin:18px 0 4px}
 .crumb a{color:var(--violet)}
 
+@media(max-width:1050px){
+  .nav-links{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(8,6,17,.98);border-bottom:1px solid var(--line);padding:8px 16px 16px;display:none}
+  .nav-links.show{display:flex}
+  .nav-links a{padding:12px 10px;border-radius:10px}
+  .nav-toggle{display:block}
+}
 @media(max-width:760px){
   html,body{overflow-x:hidden}
   .container{padding:0 18px}
@@ -367,7 +373,7 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"What is a natal (birth) chart and how is it calculated?","acceptedAnswer":{"@type":"Answer","text":"A natal chart is a map of the sky at your exact birth moment and place. Horoscope computes planet positions with the VSOP87 astronomical model and derives your Ascendant and houses from your birth time and coordinates."}},
+      {"@type":"Question","name":"What is a natal (birth) chart and how is it calculated?","acceptedAnswer":{"@type":"Answer","text":"A natal chart is a map of the sky at your exact birth moment and place. HoroscopeTools computes planet positions with the VSOP87 astronomical model and derives your Ascendant and houses from your birth time and coordinates."}},
       {"@type":"Question","name":"How accurate are these calculators?","acceptedAnswer":{"@type":"Answer","text":"The astronomy is professional-grade (VSOP87) and runs entirely in your browser. Interpretations are general, symbolic and for entertainment and self-reflection only."}},
       {"@type":"Question","name":"Is my birth information kept private?","acceptedAnswer":{"@type":"Answer","text":"Yes. All calculations run locally in your browser, so your birth date, time and place are never sent to a server."}}
     ]
@@ -395,6 +401,8 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
         <a href="/zodiac-signs/">Zodiac Signs</a>
         <a href="/natal-chart">Natal Chart</a>
         <a href="/stellium/">Stellium</a>
+        <a href="/compatibility/">Compatibility</a>
+        <a href="/guides/">Guides</a>
         <a href="/#tarot">Tarot</a>
         <a href="/#life">Life Path</a>
         <a href="/#sun">Sun Sign</a>
@@ -634,9 +642,9 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
     </section>
 
     <!-- FEATURES -->
-    <section class="section container" aria-label="Why Horoscope">
+    <section class="section container" aria-label="Why HoroscopeTools">
       <div class="section-head">
-        <h2>Why Horoscope</h2>
+        <h2>Why HoroscopeTools</h2>
         <p>A calm, beautiful space to explore the self.</p>
       </div>
       <div class="feat-grid">
@@ -708,6 +716,7 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
       <div class="foot-col">
         <h4>Tools</h4>
         <a href="/stellium/">Stellium Guide</a>
+        <a href="/compatibility/">Compatibility</a>
         <a href="/stellium/calculator/">Stellium Calculator</a>
         <a href="/zodiac-signs/">Zodiac Signs</a>
         <a href="/natal-chart">Natal Chart</a>
@@ -717,6 +726,7 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
       </div>
       <div class="foot-col">
         <h4>Learn</h4>
+        <a href="/guides/">Astrology Guides</a>
         <a href="/#faq">FAQ</a>
         <a href="natal-chart">How charts work</a>
         <a href="/#tools">All calculators</a>
@@ -741,13 +751,10 @@ th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;
         a.addEventListener('click', function () { links.classList.remove('show'); });
       });
     }
-    var path = location.pathname.split('/').pop();
+    var pathname = location.pathname.replace(/\/index\.html$/, '/') || '/';
     document.querySelectorAll('.nav-links a').forEach(function (a) {
       var href = a.getAttribute('href') || '';
-      if (href === path || (path === '' && href === 'index.html') ||
-          (path === 'index.html' && href === 'index.html')) {
-        a.classList.add('active');
-      }
+      if (href === pathname) a.classList.add('active');
     });
     var sky = document.querySelector('.bg-stars');
     if (sky && !sky.dataset.built) {

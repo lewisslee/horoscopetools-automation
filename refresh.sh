@@ -55,6 +55,10 @@ echo "▸ 12 个 daily 页"
 echo "▸ 79 个 compatibility 页"
 ( cd eph && BUILD_DATE="$STAMP" node build_compat.mjs )
 
+# ── 4b. guides 目录页 ─────────────────────────────
+echo "▸ guides 目录页"
+( cd gen && node build_guides.mjs )
+
 # ── 5. sitemap ────────────────────────────────────
 echo "▸ sitemap"
 ( cd gen && python3 build_sitemap.py )
@@ -64,6 +68,12 @@ echo "▸ 校验"
 FAIL=0
 ( cd eph && node vd.mjs | tail -2 ) || FAIL=1
 ( cd eph && node vc.mjs | tail -2 ) || FAIL=1
+GUIDES_DIRS=$(find "$BUILD/guides" -mindepth 2 -maxdepth 2 -name index.html | wc -l)
+GUIDES_LINKS=$(grep -o 'href="/guides/[^" ]*/"' "$BUILD/guides/index.html" | wc -l)
+if [ ! -f "$BUILD/guides/index.html" ] || [ "$GUIDES_LINKS" -ne "$GUIDES_DIRS" ]; then
+  echo "❌ guides 目录数量不匹配，终止部署。"
+  exit 1
+fi
 URLS=$(grep -c '<loc>' "$BUILD/sitemap.xml")
 DAILY=$(find "$BUILD/horoscope" -name index.html | wc -l)
 COMPAT=$(find "$BUILD/compatibility" -name index.html | wc -l)
