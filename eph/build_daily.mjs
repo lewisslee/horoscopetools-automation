@@ -181,17 +181,17 @@ ${JSON.stringify(ld, null, 2)}
 </head>
 <body data-sign="${idx}">
 <div class="topbar"><div class="wrap topbar-in">
-  <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+  <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
     <a class="hide-s" href="/zodiac-signs/${slug}/">${sign}</a>
     <a class="hide-s" href="/natal-chart">Natal Chart</a>
-    <a class="hide-s" href="/index.html#tarot">Tarot</a>
+    <a class="hide-s" href="/#tarot">Tarot</a>
   </nav>
 </div></div>
 <main>
   <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/index.html">Home</a><span>/</span>
+    <a href="/">Home</a><span>/</span>
     <a href="/zodiac-signs/">Zodiac Signs</a><span>/</span>
     <a href="/zodiac-signs/${slug}/">${sign}</a><span>/</span>
     <b style="color:var(--muted);font-weight:400">Today</b>
@@ -278,12 +278,12 @@ ${JSON.stringify(ld, null, 2)}
 <footer class="site-footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+      <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
       <p>Free, private tools for astrology, numerology and tarot — a calm space for self-discovery and reflection.</p>
     </div>
     <div class="foot-col"><h4>Tools</h4>
-      <a href="/natal-chart">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
-      <a href="/index.html#sun">Sun Sign</a><a href="/index.html#tarot">Daily Tarot</a></div>
+      <a href="/natal-chart">Natal Chart</a><a href="/#life">Life Path Number</a>
+      <a href="/#sun">Sun Sign</a><a href="/#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Zodiac</h4>
       <a href="/zodiac-signs/">All 12 Signs</a><a href="/zodiac-signs/aries/">Aries</a>
       <a href="/zodiac-signs/libra/">Libra</a><a href="/zodiac-signs/scorpio/">Scorpio</a></div>
@@ -292,8 +292,8 @@ ${JSON.stringify(ld, null, 2)}
       <a href="/zodiac-signs/${slug}/">${sign} Profile</a>
       <a href="/zodiac-signs/">All Horoscopes</a></div>
   </div>
-  <div class="wrap copy">© 2026 Horoscope Tools · Made for people, not for ad networks.</div>
-</footer>
+  <div class="wrap copy">© 2026 HoroscopeTools · Made for people, not for ad networks.</div>
+<nav aria-label="Site information"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a></nav></footer>
 <script type="module" src="/js/live-transits.js"></script>
 </body>
 </html>

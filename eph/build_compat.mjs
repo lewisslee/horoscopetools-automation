@@ -208,13 +208,13 @@ function footBar() {
   return `<footer class="site-footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+      <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
       <p>Free, private tools for astrology, numerology and tarot — a calm space for self-discovery and reflection.</p>
     </div>
     <div class="foot-col"><h4>Tools</h4>
       <a href="/zodiac-signs/">Zodiac Signs</a><a href="/natal-chart">Natal Chart</a>
-      <a href="/index.html#life">Life Path Number</a><a href="/index.html#sun">Sun Sign</a>
-      <a href="/index.html#tarot">Daily Tarot</a></div>
+      <a href="/#life">Life Path Number</a><a href="/#sun">Sun Sign</a>
+      <a href="/#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Compatibility</h4>
       <a href="/compatibility/">All Pairings</a><a href="/compatibility/aries/">Aries</a>
       <a href="/compatibility/libra/">Libra</a><a href="/compatibility/scorpio/">Scorpio</a></div>
@@ -223,8 +223,8 @@ function footBar() {
       <a href="/horoscope/libra/daily/">Libra Horoscope</a>
       <a href="/horoscope/scorpio/daily/">Scorpio Horoscope</a></div>
   </div>
-  <div class="wrap copy">© 2026 Horoscope Tools · Made for people, not for ad networks.</div>
-</footer>`;
+  <div class="wrap copy">© 2026 HoroscopeTools · Made for people, not for ad networks.</div>
+<nav aria-label="Site information"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a></nav></footer>`;
 }
 
 const STRUCT = {};
@@ -298,7 +298,7 @@ function pairPage(a, b, pos) {
     `${a} and ${b} score ${st.score} out of 100 (${st.tier}). Full element and modality breakdown, plus today's computed transits for this pairing.`, url) +
 `<body>
 <div class="topbar"><div class="wrap topbar-in">
-  <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+  <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
     <a class="hide-s" href="/compatibility/">Compatibility</a>
@@ -307,7 +307,7 @@ function pairPage(a, b, pos) {
   </nav></div></div>
 <main>
   <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/index.html">Home</a><span>/</span>
+    <a href="/">Home</a><span>/</span>
     <a href="/zodiac-signs/">Zodiac Signs</a><span>/</span>
     <a href="/compatibility/">Compatibility</a><span>/</span>
     <b style="color:var(--muted);font-weight:400">${a} + ${b}</b>
@@ -462,7 +462,7 @@ function singlePage(name, pos) {
     `${name} compatibility with every zodiac sign. Full 12×12 matrix, ranked pairings and a transparent scoring method.`, url) +
 `<body>
 <div class="topbar"><div class="wrap topbar-in">
-  <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+  <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
     <a class="hide-s" href="/compatibility/">Compatibility</a>
@@ -471,7 +471,7 @@ function singlePage(name, pos) {
   </nav></div></div>
 <main>
   <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/index.html">Home</a><span>/</span>
+    <a href="/">Home</a><span>/</span>
     <a href="/zodiac-signs/">Zodiac Signs</a><span>/</span>
     <a href="/zodiac-signs/${slug}/">${name}</a><span>/</span>
     <b style="color:var(--muted);font-weight:400">Compatibility</b>
@@ -604,13 +604,13 @@ function indexPage(pos) {
     'Every zodiac sign pairing scored with a transparent element and modality method. 66 unique pairings, no duplicates.', url) +
 `<body>
 <div class="topbar"><div class="wrap topbar-in">
-  <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+  <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a><a href="/compatibility/">Compatibility</a>
     <a class="hide-s" href="/natal-chart">Natal Chart</a></nav></div></div>
 <main>
   <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/index.html">Home</a><span>/</span>
+    <a href="/">Home</a><span>/</span>
     <b style="color:var(--muted);font-weight:400">Compatibility</b></nav></div>
   <header class="hero"><div class="wrap hero-in">
     <div class="glyph" aria-hidden="true">⚯︎</div>

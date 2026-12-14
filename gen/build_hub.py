@@ -121,17 +121,17 @@ page = f"""<!DOCTYPE html>
 </head>
 <body>
 <div class="topbar"><div class="wrap topbar-in">
-  <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+  <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
   <nav class="topnav">
     <a href="/zodiac-signs/">Zodiac Signs</a>
     <a class="hide-s" href="/natal-chart">Natal Chart</a>
-    <a class="hide-s" href="/index.html#life">Life Path</a>
-    <a class="hide-s" href="/index.html#tarot">Tarot</a>
+    <a class="hide-s" href="/#life">Life Path</a>
+    <a class="hide-s" href="/#tarot">Tarot</a>
   </nav>
 </div></div>
 <main>
   <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/index.html">Home</a><span>/</span><b style="color:var(--muted);font-weight:400">Zodiac Signs</b>
+    <a href="/">Home</a><span>/</span><b style="color:var(--muted);font-weight:400">Zodiac Signs</b>
   </nav></div>
 
   <header class="hero"><div class="wrap hero-in">
@@ -229,12 +229,12 @@ page = f"""<!DOCTYPE html>
 <footer class="site-footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="/index.html"><span class="mark">✦</span> Horoscope</a>
+      <a class="brand" href="/"><span class="mark">✦</span> HoroscopeTools</a>
       <p>Free, private tools for astrology, numerology and tarot — a calm space for self-discovery and reflection.</p>
     </div>
     <div class="foot-col"><h4>Tools</h4>
-      <a href="/natal-chart">Natal Chart</a><a href="/index.html#life">Life Path Number</a>
-      <a href="/index.html#sun">Sun Sign</a><a href="/index.html#tarot">Daily Tarot</a></div>
+      <a href="/natal-chart">Natal Chart</a><a href="/#life">Life Path Number</a>
+      <a href="/#sun">Sun Sign</a><a href="/#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Zodiac</h4>
       <a href="/zodiac-signs/">All 12 Signs</a><a href="/zodiac-signs/aries/">Aries</a>
       <a href="/zodiac-signs/libra/">Libra</a><a href="/zodiac-signs/scorpio/">Scorpio</a></div>
@@ -242,8 +242,8 @@ page = f"""<!DOCTYPE html>
       <a href="/zodiac-signs/#faq">FAQ</a><a href="/zodiac-signs/#cusp">Cusp Days</a>
       <a href="/zodiac-signs/#elements">Elements</a></div>
   </div>
-  <div class="wrap copy">© 2026 Horoscope Tools · Made for people, not for ad networks.</div>
-</footer>
+  <div class="wrap copy">© 2026 HoroscopeTools · Made for people, not for ad networks.</div>
+<nav aria-label="Site information"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a></nav></footer>
 </body>
 </html>
 """
