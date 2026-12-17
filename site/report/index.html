@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birth Chart Report — HoroscopeTools</title>
+<meta name="description" content="A complete written reading of your natal chart — planets, houses, and aspects — in calm, reflective language. Join the launch list for sample pages and the $19 early-reader price.">
+
+<style>
+  :root{
+    --ink:#2b2a3a; --muted:#6b6880; --bg:#faf8f4; --card:#ffffff;
+    --accent:#7a6aa8; --accent-dark:#5d4f8a; --gold:#c2a15c; --line:#e7e1d6;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  header{padding:28px 0 8px;text-align:center}
+  .brand{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .brand strong{color:var(--ink);font-weight:normal}
+  .hero{text-align:center;padding:40px 0 10px}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  h1{font-size:clamp(32px,6vw,48px);font-weight:normal;line-height:1.2;margin-bottom:18px}
+  .sub{font-size:18px;color:var(--muted);max-width:620px;margin:0 auto 30px}
+  .stars{color:var(--gold);letter-spacing:.5em;font-size:13px;margin:26px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin:26px 0;box-shadow:0 2px 14px rgba(43,42,58,.05)}
+  .card h2{font-size:24px;font-weight:normal;margin-bottom:14px}
+  .card p{margin-bottom:12px}
+  ul{padding-left:20px;margin-bottom:12px}
+  li{margin-bottom:8px}
+  .form-card{text-align:center}
+  .form-card h2{margin-bottom:6px}
+  form{max-width:460px;margin:18px auto 0;text-align:left}
+  label{display:block;font-size:14px;color:var(--muted);margin:14px 0 6px}
+  input[type=email],input[type=date]{width:100%;padding:13px 14px;font-size:16px;font-family:inherit;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  button{width:100%;margin-top:18px;padding:15px;font-size:17px;font-family:inherit;color:#fff;background:var(--accent);border:none;border-radius:10px;cursor:pointer;transition:background .2s}
+  button:hover{background:var(--accent-dark)}
+  .micro{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
+  .success{display:none;text-align:center;padding:10px 0}
+  .success p{font-size:17px}
+  .price-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px}
+  .price{flex:1;min-width:200px;border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
+  .price .amount{font-size:38px;color:var(--accent-dark)}
+  .price .label{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .price.early{border-color:var(--gold);background:#fdfaf2}
+  ol{padding-left:22px}
+  ol li{margin-bottom:10px}
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{cursor:pointer;font-size:17px}
+  details p{margin-top:10px;color:var(--muted)}
+  .note{font-size:14.5px;color:var(--muted)}
+  footer{text-align:center;padding:36px 0 48px;font-size:13.5px;color:var(--muted)}
+  footer a{color:var(--accent-dark)}
+  @media(max-width:560px){.card{padding:22px 18px}.sub{font-size:16.5px}}
+</style>
+<link rel="canonical" href="https://horoscopetools.com/report/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NM5CK35NXE"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-NM5CK35NXE");</script>
+</head>
+<body data-variant="A">
+<div class="wrap">
+
+  <header>
+    <div class="brand"><strong>HoroscopeTools</strong> · Birth Chart Report</div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">A new report — now in preparation</div>
+    <!-- Headline variants: A "Your birth chart, read slowly and in full."
+         B "You know your Sun sign. Your chart has more to say."
+         C "A birth chart reading without the fear — just your chart, clearly explained." -->
+    <h1>Your birth chart, read slowly and in full.</h1>
+    <p class="sub">You've seen your Sun, Moon, and Rising signs. This report goes further: a complete, written reading of your natal chart — planets, houses, and aspects — prepared from the same VSOP87 astronomy behind our free calculators, and written in the calm, reflective language you already know from this site.</p>
+    <p class="sub">Join the launch list to be first to know when it opens, and to receive the early-reader price.</p>
+  </section>
+
+  <section class="card form-card" id="join">
+    <h2>Join the launch list</h2>
+    <p class="note">Sample pages first. No payment today — joining simply reserves the $19 early-reader price.</p>
+
+    <!-- ▼▼▼ REPLACE the action URL below with your provider form endpoint ▼▼▼ -->
+    <form id="capture-form" action="https://app.kit.com/forms/10347080/subscriptions" method="post">
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email_address" placeholder="Your email address" autocomplete="email" required>
+
+      <label for="birthdate">Birth date (optional — helps us prepare your chart type)</label>
+      <input type="date" id="birthdate" name="fields[birth_date]">
+
+      <input type="hidden" name="fields[variant]" value="A">
+      <input type="hidden" name="fields[source_page]" value="validation">
+
+      <button type="submit" id="submit-btn">Notify me at launch</button>
+      <p class="micro">One email when the report opens, plus occasional gentle notes. No spam, no fear-based messages, unsubscribe anytime.</p>
+    </form>
+    <!-- ▲▲▲ END provider endpoint replacement ▲▲▲ -->
+
+    <div class="success" id="success-msg" role="status">
+      <p>Thank you — you're on the list. We'll write once when the report opens, with your early-reader price. In the meantime, your free birth chart is waiting.</p>
+    </div>
+  </section>
+
+  <div class="stars" aria-hidden="true">✦ ✦ ✦</div>
+
+  <section class="card">
+    <h2>What's inside the report</h2>
+    <p>A 25–35 page PDF, written for your chart specifically — not a printout of generic sign descriptions.</p>
+    <ul>
+      <li><strong>Your chart at a glance</strong> — the wheel, the element and quality balance, and the themes that organize the rest of the reading.</li>
+      <li><strong>Sun, Moon, and Rising in depth</strong> — identity, emotional needs, and how you meet the world, read together.</li>
+      <li><strong>Every planet, by sign and house</strong> — Mercury through Pluto, each in the area of life where it operates for you.</li>
+      <li><strong>The aspects that matter</strong> — where life flows, and where it asks for work, in plain language.</li>
+      <li><strong>North Node and Chiron</strong> — direction of growth and the tender place, handled gently, without fatalism.</li>
+      <li><strong>A closing reflection</strong> — three questions to sit with. No predictions, no warnings.</li>
+    </ul>
+    <p>Every report opens with a calculation receipt: the birth data used, the house system, and the astronomical model — so you can check our work against any chart you've cast before.</p>
+  </section>
+
+  <section class="card">
+    <h2>Sample pages before you pay anything</h2>
+    <p>Before launch we'll publish three real sample pages (from a volunteer's chart, shared with permission): the cover and chart wheel, one planet-in-house reading page, and the aspects summary. What you see in the sample is exactly the layout, length, and tone of the finished report.</p>
+    <p>Join the list and we'll send the sample pages as soon as they're ready, before any payment opens.</p>
+  </section>
+
+  <section class="card" id="pricing">
+    <h2>Pricing</h2>
+    <div class="price-row">
+      <div class="price early">
+        <div class="label">Early readers · launch list</div>
+        <div class="amount">$19</div>
+        <p class="note">One-time payment · PDF delivery</p>
+      </div>
+      <div class="price">
+        <div class="label">Regular price after launch</div>
+        <div class="amount">$29</div>
+        <p class="note">One-time payment · PDF delivery</p>
+      </div>
+    </div>
+    <p style="margin-top:16px">One payment, no subscription, no upsell ladder. If the report isn't what you expected, write to us within 14 days and we'll revise it once or refund you — your choice.</p>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li><strong>Join the launch list</strong> with your email (birth date optional).</li>
+      <li><strong>We send the sample pages</strong> and open ordering to the list first, at the $19 early price.</li>
+      <li><strong>You share your birth date, time, and place</strong> at checkout — only what's needed to cast the chart.</li>
+      <li><strong>Your report arrives by email</strong> as a PDF within 3–5 days, calculation receipt on page one.</li>
+    </ol>
+    <p>Not sure of your exact birth time? The report still works: we'll note which placements are time-sensitive and read the rest with full confidence.</p>
+  </section>
+
+  <section class="card">
+    <h2>Questions, answered</h2>
+    <details>
+      <summary>Is this a prediction?</summary>
+      <p>No. A birth chart report is a mirror, not a forecast. It describes patterns and questions worth reflecting on. It will not tell you what will happen, and it never uses fear to keep you reading.</p>
+    </details>
+    <details>
+      <summary>How is this different from the free calculators?</summary>
+      <p>The free tools give you placements — accurate, instant, and private. The report gives you interpretation: how the placements interact and which themes repeat. Same astronomy, different depth.</p>
+    </details>
+    <details>
+      <summary>What if my birth time is approximate or unknown?</summary>
+      <p>Tell us what you know. We'll cast the chart with a noon default, mark the time-sensitive parts clearly, and focus on what's certain.</p>
+    </details>
+    <details>
+      <summary>How long is the report, and how is it delivered?</summary>
+      <p>25–35 pages, PDF, by email, within 3–5 days of ordering. Yours to keep, print, and re-read.</p>
+    </details>
+    <details>
+      <summary>Can I get a refund?</summary>
+      <p>Yes. Within 14 days of delivery, ask for one revision or a full refund.</p>
+    </details>
+    <details>
+      <summary>Will there be other reports?</summary>
+      <p>We're preparing a compatibility (synastry) report and a year-ahead transit report next. Launch-list members hear about those first too.</p>
+    </details>
+  </section>
+
+  <section class="card form-card">
+    <h2>Be first to read your chart in full.</h2>
+    <p class="note">Sample pages first. Payment only when ordering opens.</p>
+    <form action="https://app.kit.com/forms/10347080/subscriptions" method="post" class="capture-form-bottom">
+      <label for="email2">Email address</label>
+      <input type="email" id="email2" name="email_address" placeholder="Your email address" autocomplete="email" required>
+      <input type="hidden" name="fields[variant]" value="A">
+      <input type="hidden" name="fields[source_page]" value="validation-bottom">
+      <button type="submit">Join the launch list — reserve $19</button>
+      <p class="micro">Unsubscribe anytime.</p>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Privacy, plainly</h2>
+    <p class="note">Our free tools calculate entirely in your browser — your birth data never leaves your device. A paid report is different by necessity: to write it, we receive the birth date, time, and place you share at checkout, plus your email for delivery. We use that data only to prepare and deliver your report, keep it no longer than needed for revisions and refunds, never sell it, and never use it for advertising. Joining this launch list stores only your email (and birth date, if you choose to add it).</p>
+    <p class="note" style="margin-top:12px">HoroscopeTools reports are for entertainment and self-reflection only. Astrology is a symbolic language, not a science, and a birth chart reading is not a substitute for professional medical, psychological, legal, or financial advice. Nothing in a report predicts specific events or guarantees outcomes. Decisions remain, as always, yours.</p>
+  </section>
+
+  <footer>
+    <p>HoroscopeTools — calm, private, accurate. <a href="/natal-chart">Free birth chart calculator</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/refund-policy/">Refund policy</a></p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+var query=new URLSearchParams(location.search), variant="A";
+try { var saved=sessionStorage.getItem("reportHeadline"); if (/^[ABC]$/.test(saved||"")) variant=saved; else { var r=Math.random(); variant=r<0.5?"A":r<0.75?"B":"C"; sessionStorage.setItem("reportHeadline",variant); } } catch(e) {}
+var titles={A:"Your birth chart, read slowly and in full.",B:"You know your Sun sign. Your chart has more to say.",C:"A birth chart reading without the fear — just your chart, clearly explained."};
+document.body.dataset.variant=variant; document.querySelector("h1").textContent=titles[variant];
+var source=query.get("source"); if (["homepage","birth-chart","guides","validation"].indexOf(source)<0) source="validation";
+function track(name, extra){if(typeof gtag==="function")gtag("event",name,Object.assign({variant:variant,source_page:source},extra||{}));}
+document.querySelectorAll("form").forEach(function(form,i){
+var v=form.querySelector("[name=\"fields[variant]\"]"), s=form.querySelector("[name=\"fields[source_page]\"]"); if(v)v.value=variant;if(s)s.value=source;
+var started=false;form.addEventListener("focusin",function(){if(!started){started=true;track("form_start",{form_position:i?"bottom":"hero"});}});
+form.addEventListener("submit",function(){track("form_submit",{form_position:i?"bottom":"hero"});});
+});
+var pricing=document.getElementById("pricing");if(pricing&&"IntersectionObserver" in window){var seen=false;new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting&&!seen){seen=true;track("pricing_view");}});},{threshold:0.4}).observe(pricing);}
+})();
+</script>
+</body>
+</html>

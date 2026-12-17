@@ -121,7 +121,7 @@ const outHtml =
   `</head><body><main><a href="/">HoroscopeTools</a><h1>Astrology Guides</h1>` +
   `<p>Explore birth chart placements, calculation questions and practical checklists.</p>` +
   `${sectionsHtml}</main>` +
-  `<footer><nav aria-label="Site information"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/refund-policy/">Refund policy</a> · <a href="/contact/">Contact</a></nav></footer>` +
+  `<footer><nav aria-label="Site information"><a href="/report/?source=guides">Birth chart report launch list</a> · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/refund-policy/">Refund policy</a> · <a href="/contact/">Contact</a></nav></footer>` +
   `</body></html>\n`;
 
 fs.writeFileSync(path.join(GUIDES_DIR, 'index.html'), outHtml, 'utf8');

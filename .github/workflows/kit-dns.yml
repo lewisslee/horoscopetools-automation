@@ -1,0 +1,23 @@
+name: Configure HoroscopeTools Kit DNS
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/kit-dns.yml'
+      - 'ops/report-launch/configure-kit-dns.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: horoscopetools-kit-dns
+  cancel-in-progress: false
+jobs:
+  configure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add missing Kit DNS records
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python3 ops/report-launch/configure-kit-dns.py
