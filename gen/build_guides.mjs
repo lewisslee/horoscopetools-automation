@@ -119,7 +119,7 @@ const outHtml =
   `<link rel="canonical" href="https://horoscopetools.com/guides/">` +
   `<style>body{margin:0;background:#0c0d18;color:#f6f3ff;font:17px/1.7 system-ui,sans-serif}main,footer{max-width:900px;margin:auto;padding:24px}h1,h2{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(2.2rem,7vw,3.6rem)}h2{margin-top:1.8em}a{color:#f0c86a}li{margin:.35rem 0}footer{border-top:1px solid #ffffff33}</style>` +
   `</head><body><main><a href="/">HoroscopeTools</a><h1>Astrology Guides</h1>` +
-  `<p>Explore birth chart placements, calculation questions and practical checklists.</p>` +
+  `<p>Explore birth chart placements, calculation questions and practical checklists.</p><p>For a written reading of your natal chart, explore the <a href="/report/?source=guides">birth chart report launch list</a>.</p>` +
   `${sectionsHtml}</main>` +
   `<footer><nav aria-label="Site information"><a href="/report/?source=guides">Birth chart report launch list</a> · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/refund-policy/">Refund policy</a> · <a href="/contact/">Contact</a></nav></footer>` +
   `</body></html>\n`;
