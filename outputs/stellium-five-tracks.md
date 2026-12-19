@@ -323,3 +323,4 @@ No new article was published in this run. The owner confirmed the previous Moon 
 - Material bank: owner-supplied US monthly volume 480; original worksheet and SVG created. Approved queue now exhausted.
 - Independent answer: https://horoscopetools.com/guides/mars-in-third-house/ returned 200; sitemap and contextual links from Mars sign and third-house guides verified. Actions 50415657545 succeeded.
 - Visual/video: original SVG returned 200; no public video produced. PageSpeed returned 429; GSC account comparison unavailable because Windows Chrome control returned access denied on retry. No metrics inferred.
+- Next-queue research: checked live sitemap and public Google suggestions for three unapproved candidates. No search volumes obtained or inferred; no additional page published. See outputs/2026-12-19-next-queue-research.md.
