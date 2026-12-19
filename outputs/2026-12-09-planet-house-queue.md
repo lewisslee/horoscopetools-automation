@@ -1,0 +1,19 @@
+# Owner-approved daily queue — 2026-12-09
+
+Volumes are US 12-month averages supplied by the owner. Publish no more than one daily. Equal volumes retain the order given here. Confirm live publication before marking any item complete.
+
+1. 1300 — pluto in first house — published — https://horoscopetools.com/guides/pluto-in-first-house/ — online verified 2026-12-09 Tokyo; exact first-online timestamp unavailable; Actions run 48328684300 succeeded
+2. 1000 — saturn in first house — published — https://horoscopetools.com/guides/saturn-in-first-house/ — verified 2026-12-10 Tokyo, Actions run 48435809291; exact first-online timestamp unavailable
+3. 1000 — mars in eighth house — published — https://horoscopetools.com/guides/mars-in-eighth-house/ — verified 2026-12-11 Tokyo, Actions run 48678153849; exact first-online timestamp unavailable
+4. 880 — jupiter in first house — published — https://horoscopetools.com/guides/jupiter-in-first-house/ — verified 2026-12-12 Tokyo, Actions run 48902080095; covers jupiter 1st house; exact first-online timestamp unavailable
+5. 720 — neptune in first house — published — https://horoscopetools.com/guides/neptune-in-first-house/ — verified 2026-12-13 Tokyo, Actions run 49043784225; exact first-online timestamp unavailable
+6. 590 — mars in second house — published — https://horoscopetools.com/guides/mars-in-second-house/ — verified 2026-12-14 Tokyo, Actions run 49182668764; exact first-online timestamp unavailable
+7. 590 — mars in fifth house — published — https://horoscopetools.com/guides/mars-in-fifth-house/ — verified 2026-12-16 Tokyo; Actions run 49743226467 succeeded. Exact first-online timestamp unavailable.
+8. 590 — mars in sixth house — published — https://horoscopetools.com/guides/mars-in-sixth-house/ — verified 2026-12-17 Tokyo; Actions run 49998431928 succeeded; exact first-online timestamp unavailable.
+9. 590 — uranus in first house — published — https://horoscopetools.com/guides/uranus-in-first-house/ — verified 2026-12-18 Tokyo; Actions 50189249573 succeeded. Exact first-online timestamp unavailable.
+10. 480 — mars in third house — published — https://horoscopetools.com/guides/mars-in-third-house/ — verified 2026-12-19 Tokyo; Actions 50415657545 succeeded; exact first-online timestamp unavailable.
+
+On 2026-12-09 the live sitemap was opened in Chrome; none of these ten topics had a matching dedicated URL. This does not prove that related content is absent from all existing pages. The prior seven-page GSC evaluation must wait until report data extend beyond 2026-12-09, as instructed by the owner.
+
+
+

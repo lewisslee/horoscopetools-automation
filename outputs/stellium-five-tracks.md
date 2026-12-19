@@ -179,3 +179,147 @@
 3. **Material bank:** completed the final approved planet-placement intents, `neptune sign` and `uranus sign`. The next approved family is the combined Moon-sign page, subject to its queue rules.
 4. **Question/answer:** each guide adds three direct answers and keeps natal/transit, precise-boundary, birth-time and high-stakes decision limits explicit.
 5. **Visual/video:** no image or public video was completed today; this remains incomplete rather than counted as output.
+
+# 2026-11-30 — work status
+
+1. **Interface:** no improvement implemented or verified in this run.
+2. **Competitor observation:** no new observation completed; Windows browser control returned access denied during inventory.
+3. **Material bank:** the next remaining approved intent is the combined aspects-family page; its Step 7 audit is not complete. No second new intent was assumed.
+4. **Question/answer:** no new approved-page answer added in this run.
+5. **Visual/video:** no original image or public video completed in this run.
+
+No new article was published in this run. The owner confirmed the previous Moon and Big Three pages on a real phone; this is not a test of any future page.
+
+## 2026-12-01 — verified progress
+
+- Interface: no separate visual improvement verified today. New houses page has a new responsive layout and schematic; an actual mobile-data check by the owner remains pending. Do not count desktop viewport as that check.
+- Competitors: Astro Charts homepage was read as a later Google result and presents its chart tools above celebrity examples. The other fixed benchmarks, exploreastrology.co.uk and alabe.com, have not been newly checked today.
+- Sources: the houses result sequence, accessible page-body notes, reader question and the unavailable Quora result are recorded in outputs/2026-12-01-houses-overview-audit.md. Google official keyword volume has not been read today; no new volumes are asserted.
+- Direct answers: the published houses overview answers whether houses equal signs, whether empty houses mean nothing happens, and how uncertain birth time affects house placements. The post-publication competitive table and unique-content percentage remain unverified.
+- Image/video: original schematic at https://horoscopetools.com/guides/astrology-houses/house-reading.svg is embedded and returned HTTP 200. No video publication claimed.
+- Publication: https://horoscopetools.com/guides/astrology-houses/ returned HTTP 200, expected body, sitemap listing and two contextual body inlinks. One new page is verified today; first actual online time is unknown. Existing queue families have corresponding paths and no second approved new topic has been established; pre-audit-only element terms are not approved for publication.
+# 2026-12-03 — Mars in seventh house
+
+- Interface: new page includes a keyboard-focusable scroll region for its wide checklist; actual phone and keyboard tests not performed.
+- Competitors: today's three fixed competitor pages were not read; no new comparison claimed.
+- Research: approved queue topic used; original-material, Google keyword and real-question sources were not newly run today.
+- Q&A: page provides an independent answer in its first paragraph; no newly sourced real-user question was verified.
+- Image/video: no original image or published video produced.
+- GSC/GA4: not accessed; no values inferred. The 2026-12-03 page is online and included in sitemap; exact first-online timestamp is unavailable.
+# 2026-12-04 — Mars in tenth house
+
+- Interface: the new page has a focusable horizontally scrollable checklist; actual phone and keyboard testing remain outstanding.
+- Competitors: no new review of the three fixed competitors completed today.
+- Research: the owner-approved queue was used; original materials, official keyword sources and real-user questions were not newly run today.
+- Q&A: the new page has a direct opening answer; no newly sourced real-user question was verified.
+- Image/video: no original image or published video produced.
+- GSC/GA4: not accessed today; no values inferred. The page is online and in the sitemap; exact first-online timestamp unavailable.
+# 2026-12-05 — Mercury in seventh house
+
+- Interface: the new page has a focusable horizontal checklist region; actual phone and keyboard testing remain outstanding.
+- Competitors: no new review of the three fixed competitors completed today.
+- Research: owner-approved queue used; original materials, official keyword sources and real-user questions were not newly run today.
+- Q&A: the new page opens with an independent direct answer; no newly sourced real-user question was verified.
+- Image/video: no original image or published video produced.
+- GSC/GA4: not accessed today; no values inferred. Page is live and in sitemap; exact first-online timestamp unavailable.
+# 2026-12-06 — Mercury in tenth house
+
+- Interface: the new page includes a focusable horizontal checklist region; actual phone and keyboard testing remain outstanding.
+- Competitors: no new review of the three fixed competitors completed today.
+- Research: owner-approved queue used; original materials, official keyword sources and real-user questions were not newly run today.
+- Q&A: the new page begins with a direct answer; no newly sourced real-user question was verified.
+- Image/video: no original image or published video produced.
+- GSC/GA4: not accessed today; no values inferred. Page is live and in sitemap; exact first-online timestamp unavailable.
+# 2026-12-07 — Mercury in first house
+
+- Interface: the new page includes a focusable horizontal checklist region; actual phone and keyboard testing remain outstanding.
+- Competitors: no new review of the three fixed competitors completed today.
+- Research: owner-approved queue used; original materials, official keyword sources and real-user questions were not newly run today.
+- Q&A: the new page begins with a direct answer; no newly sourced real-user question was verified.
+- Image/video: no original image or published video produced.
+- GSC/GA4: not accessed today; no values inferred. Page is live and in sitemap; exact first-online timestamp unavailable.
+# 2026-12-08 — Mercury in third house
+
+- Interface: the new page includes a focusable horizontal checklist region; actual phone and keyboard testing remain outstanding.
+- Competitors: no new review of the three fixed competitors completed today.
+- Research: owner-approved queue used; original materials, official keyword sources and real-user questions were not newly run today.
+- Q&A: the new page begins with a direct answer; no newly sourced real-user question was verified.
+- Image/video: no original image or published video produced.
+- GSC/GA4: not accessed today; no values inferred. Page is live and in sitemap; exact first-online timestamp unavailable.
+
+### 2026-12-10 Tokyo — Saturn first house
+- Interface: new page includes a horizontally scrollable worksheet; real-phone cellular verification unavailable.
+- Competitors: no new fixed-competitor observation in this run.
+- Source bank: owner-provided approved keyword and volume; no new source-bank run.
+- Q&A: opening sentence directly addresses Saturn in the first house; chart is a reflection prompt.
+- Image/video: no original image or public video produced.
+- Publication: commit f04d267 pushed; Actions run 48435809291 in progress at last check. Prepublication audit: outputs/2026-12-10-saturn-first-audit.md; PageSpeed API 429.
+
+- Deployment update: Actions 48435809291 succeeded; live HTTP 200, body, sitemap and both body links verified. Exact first-online time unavailable.
+
+### 2026-12-11 Tokyo — Mars eighth house
+- Interface: new horizontally scrollable worksheet; real-phone cellular check unavailable.
+- Competitors: fixed competitors not newly examined today.
+- Source bank: owner-approved keyword; official keyword and firsthand-question source runs not completed today.
+- Q&A: page opens with a direct answer, but no newly sourced real-user question verified.
+- Image/video: none created or published.
+- Publication: Actions 48678153849 succeeded; body, HTTP 200, sitemap and two contextual body links verified. Exact first-online time unavailable. Four-item audit in outputs/2026-12-11-mars-eighth-audit.md; PageSpeed API 429.
+
+### 2026-12-12 Tokyo — Jupiter first house
+- Interface: new horizontally scrollable worksheet; real-phone cellular check unavailable.
+- Competitors: fixed competitors not newly examined today.
+- Source bank: owner-approved keyword; official keyword and firsthand-question source runs not completed today.
+- Q&A: page opens with a direct answer, but no newly sourced real-user question verified.
+- Image/video: none created or published.
+- Publication: Actions 48902080095 succeeded; body, HTTP 200, sitemap and two contextual body links verified. Both Jupiter keyword variants covered. Exact first-online time unavailable. Audit: outputs/2026-12-12-jupiter-first-audit.md; PageSpeed API 429.
+
+### 2026-12-13 Tokyo — Neptune first house
+- Interface: new horizontally scrollable worksheet; real-phone cellular check unavailable.
+- Competitors: fixed competitors not newly examined today.
+- Source bank: owner-approved keyword; official keyword and firsthand-question source runs not completed today.
+- Q&A: page opens with a direct answer, but no newly sourced real-user question verified.
+- Image/video: none created or published.
+- Publication: Actions 49043784225 succeeded; body, HTTP 200, sitemap and two contextual body links verified. Exact first-online time unavailable. Audit: outputs/2026-12-13-neptune-first-audit.md; PageSpeed API 429.
+
+### 2026-12-14 Tokyo — Mars second house
+- Interface: new horizontally scrollable worksheet; real-phone cellular check unavailable.
+- Competitors: fixed competitors not newly examined today.
+- Source bank: owner-approved keyword; official keyword and firsthand-question source runs not completed today.
+- Q&A: page opens with a direct answer, but no newly sourced real-user question verified.
+- Image/video: none created or published.
+- Publication: Actions 49182668764 succeeded; body, HTTP 200, sitemap and two contextual body links verified. Exact first-online time unavailable. Audit: outputs/2026-12-14-mars-second-audit.md; PageSpeed API 429.
+
+### 2026-12-16 Tokyo — Mars fifth house, prepared
+
+- Interface: a focusable worksheet with a scrolling region. Real phone cellular validation pending.
+- Competitors: no new review completed.
+- Source bank: owner-supplied US monthly volume 590, from the approved queue.
+- Q&A: direct opening on creative initiative and play.
+- Image/video: no new asset or public video produced.
+- Publication: pending deployment and live verification. Audit in outputs/2026-12-16-mars-fifth-audit.md.
+
+- Deployment update: Actions 49743226467 succeeded; live HTTP 200, body, sitemap and both contextual body links verified on 2026-12-16 Tokyo. Exact first-online time unavailable.
+
+## 2026-12-17 — Mars in the Sixth House
+- Interface: original duty → permission → quality → stop diagram and keyboard-scrollable worksheet deployed; HTTP 200 verified.
+- Competitor structure: no new competitor sample collected today; existing cluster structure retained.
+- Materials: original SVG diagram and task-review fields created; no new keyword or traffic estimates.
+- Independent answer: https://horoscopetools.com/guides/mars-in-sixth-house/ ; two contextual body links and sitemap verified; Actions 49998431928 succeeded.
+- Visual: original /assets/mars-sixth-workflow.svg returned 200. No video published.
+- PageSpeed returned 429; real-phone validation and GSC/GA4 not retrieved. See outputs/2026-12-17-mars-sixth-audit.md.
+
+## 2026-12-18 — Uranus in the First House
+- Interface: keyboard-scrollable worksheet and original sign/house/Ascendant diagram deployed; live HTTP 200 verified.
+- Competitor structure: no new competitor sample collected today.
+- Materials: owner-provided US monthly volume 590; original worksheet and diagram created. No new search-volume estimates.
+- Independent answer: https://horoscopetools.com/guides/uranus-in-first-house/ ; sitemap and two contextual body links verified. Actions 50189249573 succeeded.
+- Visual: original /assets/uranus-first-house-check.svg returned 200. No video published.
+- PageSpeed returned 429; real-phone and GSC/GA4 account checks unavailable. See outputs/2026-12-18-uranus-first-audit.md.
+
+## 2026-12-19 — Mars in the Third House
+
+- Interface: keyboard-scrollable conversation worksheet with an original intention → words → feedback diagram; source checks passed. Real-phone traffic verification unavailable.
+- Competitor structure: no new competitor sample collected; the approved queue does not require a fresh top-ten audit.
+- Material bank: owner-supplied US monthly volume 480; original worksheet and SVG created. Approved queue now exhausted.
+- Independent answer: https://horoscopetools.com/guides/mars-in-third-house/ returned 200; sitemap and contextual links from Mars sign and third-house guides verified. Actions 50415657545 succeeded.
+- Visual/video: original SVG returned 200; no public video produced. PageSpeed returned 429; GSC account comparison unavailable because Windows Chrome control returned access denied on retry. No metrics inferred.
