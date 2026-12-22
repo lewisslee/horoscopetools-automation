@@ -647,6 +647,7 @@ function indexPage(pos) {
         ${SIGNS.map(n => `<a href="/compatibility/${lower(n)}/"><span class="sg">${GLYPHS[SIGNS.indexOf(n)]}${VS}</span>${n}</a>`).join('')}
       </div></section>
   </div>
+<p class="wrap">For your own chart in full, <a href="/report/?src=compatibility">start with your own birth chart report</a> launch list.</p>
 </main>
 ${footBar()}
 </body></html>`;
