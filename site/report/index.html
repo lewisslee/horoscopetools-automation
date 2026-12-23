@@ -95,6 +95,7 @@
     </form>
     <!-- ▲▲▲ END provider endpoint replacement ▲▲▲ -->
 
+    <p><a href="https://payhip.com/b/e7Da4">Start with the $9 Birth Chart Worksheet</a></p>
     <div class="success" id="success-msg" role="status">
       <p>Thank you — you're on the list. We'll write once when the report opens, with your early-reader price. In the meantime, your free birth chart is waiting.</p>
     </div>
@@ -120,6 +121,9 @@
     <h2>Sample pages before you pay anything</h2>
     <p>Before launch we'll publish three real sample pages (from a volunteer's chart, shared with permission): the cover and chart wheel, one planet-in-house reading page, and the aspects summary. What you see in the sample is exactly the layout, length, and tone of the finished report.</p>
     <p>Join the list and we'll send the sample pages as soon as they're ready, before any payment opens.</p>
+    <h3>Illustrative report excerpt</h3>
+    <p><strong>Reading a house placement</strong> — A house describes an area of life to reflect on. Before interpreting a Moon placement, check the recorded birth time and the house system used. If the Moon is close to a house boundary, a different system may place it in a neighboring house. Keep the uncertainty visible and compare the inputs before choosing an interpretation.</p>
+    <p>This example illustrates the reading format and does not describe a real person’s chart.</p>
   </section>
 
   <section class="card" id="pricing">
@@ -210,7 +214,7 @@ var query=new URLSearchParams(location.search), variant="A";
 try { var saved=sessionStorage.getItem("reportHeadline"); if (/^[ABC]$/.test(saved||"")) variant=saved; else { var r=Math.random(); variant=r<0.5?"A":r<0.75?"B":"C"; sessionStorage.setItem("reportHeadline",variant); } } catch(e) {}
 var titles={A:"Your birth chart, read slowly and in full.",B:"You know your Sun sign. Your chart has more to say.",C:"A birth chart reading without the fear — just your chart, clearly explained."};
 document.body.dataset.variant=variant; document.querySelector("h1").textContent=titles[variant];
-var source=query.get("src") || query.get("utm_source") || query.get("source"); if (["home","moon-rising","aspects-guide","homepage","birth-chart","guides","validation","sun-moon-rising","moon-sign","compatibility"].indexOf(source)<0) source="validation";
+var source=query.get("src") || query.get("utm_source") || query.get("source"); if (["home","moon-rising","aspects-guide","homepage","birth-chart","guides","validation","sun-moon-rising","moon-sign","compatibility","numerology","tarot"].indexOf(source)<0) source="validation";
 function track(name, extra){if(typeof gtag==="function")gtag("event",name,Object.assign({variant:variant,source_page:source},extra||{}));}
 track("report_view");
 document.querySelectorAll("form").forEach(function(form,i){
