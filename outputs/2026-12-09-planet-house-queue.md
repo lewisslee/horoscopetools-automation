@@ -26,3 +26,7 @@ Approved queue remains exhausted. Public suggestion research and GSC inspection 
 ## 2026-12-24
 
 Queue remains exhausted. Public suggestion leads were checked against the live sitemap and guide text; no owner-designated monthly volumes were available. No new term was approved or deployed. See 2026-12-24-queue-and-gsc.md.
+
+### 2026-12-24 brief verification
+
+The Dec 24 brief's new P0/P1/P2/P3 items were checked read-only. `fo-verify` is absent from the live home source; sitemap has 253 URLs and no `lastmod`; all three requested report links exist but their anchor strings differ from the brief; the report has visible FAQ content but no FAQPage JSON-LD. No site edit or deployment was made in this verify-only run. See 2026-12-24-queue-and-gsc.md.
