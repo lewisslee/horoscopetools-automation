@@ -364,3 +364,11 @@ No new article was published in this run. The owner confirmed the previous Moon 
 - Material bank: fetched 253 sitemap URLs and 98 guide pages; checked public US/English Google suggestions against dedicated slugs and exact guide text. Evidence: outputs/horoscope-research-20261224.json. Suggestions provide no monthly volume.
 - Independent answer: no new article; approved queue exhausted. GSC report last updated Dec 18 showed 156 indexed. Dec 15–21 seven-page filter showed 0 clicks and 0 impressions; position is not meaningful. Details in 2026-12-24-queue-and-gsc.md.
 - Visual/video: no new asset or public video. No deployment initiated.
+
+
+### Dec 24 brief and GSC recheck
+
+- Interface/publication: no site edit or deployment in this verify-only run; zero new pages today.
+- GSC indexing report now updated 2026-12-21: 156 indexed, 174 not indexed (38 alternate canonical, 32 redirects, 98 discovered, 6 crawled). This supersedes the earlier snapshot in this day's note. Seven URL checks: six discovered-not-indexed, Mercury tenth-house URL unknown to Google.
+- GSC performance Dec 16–22: site 0 clicks, 10 impressions, average position 36.2. Seven-page filter: 0 clicks, 0 impressions; position not meaningful.
+- Live brief checks: home source lacks fo-verify, sitemap has no lastmod, three CTA links exist with different anchor copy, and /report/ has visible FAQ but no FAQPage JSON-LD. Details in outputs/2026-12-24-queue-and-gsc.md.
