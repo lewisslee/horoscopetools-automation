@@ -26,9 +26,10 @@ cd "$HERE"
 
 SRC="$HERE/site"
 BUILD="$HERE/build"
-DAY="$(TZ=Asia/Shanghai date +%Y-%m-%d)"
+DAY="$(TZ=Asia/Tokyo date +%Y-%m-%d)"
 STAMP="${DAY}T06:00:00Z"
 export SITE_ROOT="$BUILD"
+export SITE_BUILD_DATE="$DAY"
 
 echo "════════════════════════════════════════════"
 echo "  每日重建  $DAY"
@@ -75,6 +76,11 @@ if [ ! -f "$BUILD/guides/index.html" ] || [ "$GUIDES_LINKS" -ne "$GUIDES_DIRS" ]
   exit 1
 fi
 URLS=$(grep -c '<loc>' "$BUILD/sitemap.xml")
+LASTMOD=$(grep -c '<lastmod>' "$BUILD/sitemap.xml")
+if [ "$LASTMOD" -ne "$URLS" ]; then
+  echo "❌ sitemap lastmod 数量 $LASTMOD 与 URL 数 $URLS 不一致，终止部署。"
+  exit 1
+fi
 DAILY=$(find "$BUILD/horoscope" -name index.html | wc -l)
 COMPAT=$(find "$BUILD/compatibility" -name index.html | wc -l)
 SIGNS=$(find "$BUILD/zodiac-signs" -name index.html | wc -l)

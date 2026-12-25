@@ -34,3 +34,20 @@ The Dec 24 brief's new P0/P1/P2/P3 items were checked read-only. `fo-verify` is 
 ## 2026-12-25
 
 Queue remains exhausted. Nine fresh Google US/English autocomplete candidates were checked against sitemap slugs and exact phrases across 98 guide pages. No owner-provided volume figures were available; no item was added and no page deployed. See 2026-12-25-queue-and-gsc.md.
+
+
+## 2026-12-25 — Owner-approved next batch
+
+The owner supplied US 12-month average monthly volumes and low competition for the next nine intents. Publish one per day in this exact order after verifying the live sitemap and page intent first:
+
+1. 880 — venus in fifth house
+2. 720 — jupiter in eleventh house
+3. 720 — pluto in second house
+4. 590 — sun in sixth house (sun in 6th house is the same intent, not a separate page)
+5. 390 — neptune in seventh house
+6. 70 — saturn in ninth house
+7. 70 — uranus in third house
+8. 40 — mars in ninth house
+9. 40 — mercury in fourth house
+
+All four lower-volume items remain after the first five in the order above. Volumes and low-competition labels are owner supplied on 2026-12-25, not independently estimated. Venus in Fifth House was added to today's build; mark it published only after the production URL and sitemap are verified.

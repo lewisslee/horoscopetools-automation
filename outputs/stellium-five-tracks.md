@@ -381,3 +381,12 @@ No new article was published in this run. The owner confirmed the previous Moon 
 - Independent answer: no page today. Approved queue is exhausted and no new owner-provided monthly volume was available.
 - Visual/video: no new asset or public video.
 - GSC indexing remains last updated Dec 21: 156 indexed, 174 not indexed. Seven-day performance remains Dec 16–22: 0 clicks, 10 impressions, average position 36.2 sitewide. Seven-page filter has 0 clicks and 0 impressions; position is not meaningful. No newer period available.
+
+
+# 2026-12-25 — HoroscopeTools daily work
+
+1. **Interface:** added a mobile-width horizontal-scroll region for the seven-column Venus in the Fifth House worksheet; image scales to the viewport. A real-phone check was not available in this session, so no real-device result is claimed.
+2. **Competitor method:** kept the established fixed comparison set; no per-keyword Google natural-top-ten review was required by the current approved queue protocol. No competitor page was copied.
+3. **Material bank:** recorded the owner’s nine US monthly-volume and low-competition values in the daily queue; sun in 6th house is retained only as a spelling variant of the sixth-house term.
+4. **Independent answer:** “Venus in the fifth house” is framed as a birth-chart placement for reflection, with the worksheet separating personal enjoyment, chosen expression, observed response, and inferred approval.
+5. **Visual:** reused the site’s existing house-reading diagram (/guides/astrology-houses/house-reading.svg) in the new article. No new graphic or video was created or published.
