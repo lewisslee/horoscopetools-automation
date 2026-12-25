@@ -372,3 +372,12 @@ No new article was published in this run. The owner confirmed the previous Moon 
 - GSC indexing report now updated 2026-12-21: 156 indexed, 174 not indexed (38 alternate canonical, 32 redirects, 98 discovered, 6 crawled). This supersedes the earlier snapshot in this day's note. Seven URL checks: six discovered-not-indexed, Mercury tenth-house URL unknown to Google.
 - GSC performance Dec 16–22: site 0 clicks, 10 impressions, average position 36.2. Seven-page filter: 0 clicks, 0 impressions; position not meaningful.
 - Live brief checks: home source lacks fo-verify, sitemap has no lastmod, three CTA links exist with different anchor copy, and /report/ has visible FAQ but no FAQPage JSON-LD. Details in outputs/2026-12-24-queue-and-gsc.md.
+
+## 2026-12-25 — Queue research and GSC
+
+- Interface: no change or deployment.
+- Competitor structure: no new sample collected.
+- Materials: checked public Google US/English autocomplete and compared candidate planet-house phrases with 253 sitemap entries and all 98 guides. Nine unmatched leads are documented in outputs/2026-12-25-queue-and-gsc.md. Autocomplete does not provide monthly volume.
+- Independent answer: no page today. Approved queue is exhausted and no new owner-provided monthly volume was available.
+- Visual/video: no new asset or public video.
+- GSC indexing remains last updated Dec 21: 156 indexed, 174 not indexed. Seven-day performance remains Dec 16–22: 0 clicks, 10 impressions, average position 36.2 sitewide. Seven-page filter has 0 clicks and 0 impressions; position is not meaningful. No newer period available.
