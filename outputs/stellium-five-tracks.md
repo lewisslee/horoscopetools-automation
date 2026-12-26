@@ -390,3 +390,14 @@ No new article was published in this run. The owner confirmed the previous Moon 
 3. **Material bank:** recorded the owner’s nine US monthly-volume and low-competition values in the daily queue; sun in 6th house is retained only as a spelling variant of the sixth-house term.
 4. **Independent answer:** “Venus in the fifth house” is framed as a birth-chart placement for reflection, with the worksheet separating personal enjoyment, chosen expression, observed response, and inferred approval.
 5. **Visual:** reused the site’s existing house-reading diagram (/guides/astrology-houses/house-reading.svg) in the new article. No new graphic or video was created or published.
+
+
+# 2026-12-26 — HoroscopeTools daily work
+
+1. **Interface:** added a responsive horizontally scrollable worksheet to the Jupiter in the Eleventh House guide; keyboard focus is visible and column headers are semantic. A real-phone data-connection check is not available in this session.
+2. **Competitor method:** no keyword-specific top-ten review was required by the owner-approved daily queue. Existing fixed benchmark set retained; no competitor copy used.
+3. **Material bank:** used the owner-supplied 720 US 12-month average monthly searches and low-competition label for “jupiter in eleventh house”; no independent volume or difficulty estimate.
+4. **Independent answer:** the new guide separates a group’s stated aim, the reader’s accepted role, actual contribution, observed reciprocity and an explicit boundary; it does not promise popularity or group success.
+5. **Visual:** created an original Jupiter / shared-project illustration and embedded it with descriptive alt text.
+6. **GSC:** current Search Console access is unavailable to this session; no fresh indexing, clicks or average-position values are claimed.
+7. **Deployment:** page and queue updates are in the 2026-12-26 publishing commit; mark the page published only after production HTTP, body, sitemap and both contextual body links are verified.

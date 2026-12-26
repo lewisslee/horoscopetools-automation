@@ -50,4 +50,20 @@ The owner supplied US 12-month average monthly volumes and low competition for t
 8. 40 — mars in ninth house
 9. 40 — mercury in fourth house
 
-All four lower-volume items remain after the first five in the order above. Volumes and low-competition labels are owner supplied on 2026-12-25, not independently estimated. Venus in Fifth House was added to today's build; mark it published only after the production URL and sitemap are verified.
+All four lower-volume items remain after the first five in the order above. Volumes and low-competition labels are owner supplied on 2026-12-25, not independently estimated. Venus in Fifth House — published and live verified 2026-12-25 Tokyo; Actions run 51729302251 succeeded.
+
+## 2026-12-26 — owner-approved next batch
+
+Owner supplied US 12-month average monthly searches and low competition on 2026-12-26. Publish at most one per day, in this order. The first candidate below was checked against the current live sitemap and dedicated Jupiter/11th-house guide content; no dedicated Jupiter in Eleventh House page was present. Do not duplicate an existing intent.
+
+1. 880 — venus in fifth house — published 2026-12-25 — https://horoscopetools.com/guides/venus-in-fifth-house/
+2. 720 — jupiter in eleventh house — build prepared 2026-12-26; awaiting live deployment verification — https://horoscopetools.com/guides/jupiter-in-eleventh-house/
+3. 720 — pluto in second house — queued
+4. 590 — sun in sixth house — queued; sun in 6th house is the same intent, not a separate page
+5. 390 — neptune in seventh house — queued
+6. 70 — saturn in ninth house — queued
+7. 70 — uranus in third house — queued
+8. 40 — mars in ninth house — queued
+9. 40 — mercury in fourth house — queued
+
+All search-volume figures and low-competition labels above are owner supplied; none was independently estimated. After the nine terms are addressed, run a live-site coverage inventory before declaring this topic family complete.
