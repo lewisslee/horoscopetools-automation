@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">A three-step Pluto in the second house worksheet</title>
+<desc id="desc">Observe a real resource or event, label the astrology interpretation separately, then choose a boundary or next check.</desc>
+<rect width="960" height="300" rx="24" fill="#fbf9ff"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="32" y="62" width="270" height="176" rx="18" fill="#fff" stroke="#513c6c" stroke-width="3"/>
+<text x="167" y="110" font-size="18" font-weight="700" fill="#513c6c">OBSERVE</text>
+<text x="167" y="148" font-size="21" fill="#29243a">Resource or value</text>
+<text x="167" y="180" font-size="17" fill="#635b70">What happened?</text>
+<text x="167" y="209" font-size="17" fill="#635b70">What do I know?</text>
+<path d="M320 150h86" stroke="#513c6c" stroke-width="5"/><path d="m394 137 18 13-18 13" fill="none" stroke="#513c6c" stroke-width="5"/>
+<rect x="420" y="62" width="270" height="176" rx="18" fill="#f4e9ef" stroke="#513c6c" stroke-width="3"/>
+<text x="555" y="110" font-size="18" font-weight="700" fill="#513c6c">INTERPRET</text>
+<text x="555" y="148" font-size="21" fill="#29243a">Pluto + second house</text>
+<text x="555" y="180" font-size="17" fill="#635b70">Label as symbolism</text>
+<text x="555" y="209" font-size="17" fill="#635b70">Keep uncertainty visible</text>
+<path d="M708 150h86" stroke="#513c6c" stroke-width="5"/><path d="m782 137 18 13-18 13" fill="none" stroke="#513c6c" stroke-width="5"/>
+<rect x="808" y="62" width="120" height="176" rx="18" fill="#29243a"/>
+<text x="868" y="110" font-size="17" font-weight="700" fill="#fff">CHECK</text>
+<text x="868" y="153" font-size="17" fill="#fff">Boundary</text>
+<text x="868" y="183" font-size="17" fill="#fff">or next</text>
+<text x="868" y="213" font-size="17" fill="#fff">step</text>
+</g>
+</svg>
