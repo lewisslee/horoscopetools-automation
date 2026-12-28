@@ -21,6 +21,6 @@
 # ── sitemap + robots ─────────────────────────────────────────
 /sitemap.xml
   Content-Type: application/xml
-  Cache-Control: public, max-age=86400
+  Cache-Control: no-cache, max-age=0, must-revalidate
 /robots.txt
   Cache-Control: public, max-age=86400
