@@ -57,8 +57,8 @@ All four lower-volume items remain after the first five in the order above. Volu
 Owner supplied US 12-month average monthly searches and low competition on 2026-12-26. Publish at most one per day, in this order. The first candidate below was checked against the current live sitemap and dedicated Jupiter/11th-house guide content; no dedicated Jupiter in Eleventh House page was present. Do not duplicate an existing intent.
 
 1. 880 — venus in fifth house — published 2026-12-25 — https://horoscopetools.com/guides/venus-in-fifth-house/
-2. 720 — jupiter in eleventh house — build prepared 2026-12-26; awaiting live deployment verification — https://horoscopetools.com/guides/jupiter-in-eleventh-house/
-3. 720 — pluto in second house — queued
+2. 720 — jupiter in eleventh house — published and live verified 2026-12-26 — https://horoscopetools.com/guides/jupiter-in-eleventh-house/
+3. 720 — pluto in second house — published and live verified 2026-12-28 — https://horoscopetools.com/guides/pluto-in-second-house/
 4. 590 — sun in sixth house — queued; sun in 6th house is the same intent, not a separate page
 5. 390 — neptune in seventh house — queued
 6. 70 — saturn in ninth house — queued
@@ -67,3 +67,18 @@ Owner supplied US 12-month average monthly searches and low competition on 2026-
 9. 40 — mercury in fourth house — queued
 
 All search-volume figures and low-competition labels above are owner supplied; none was independently estimated. After the nine terms are addressed, run a live-site coverage inventory before declaring this topic family complete.
+
+
+## 2026-12-28 — Pluto in Second House published
+
+Published the next queued term, `pluto in second house`, using the owner-supplied US 12-month average monthly-search figure and low-competition label. No competing exact-intent page was present in the live sitemap or relevant second-house/Pluto guides before drafting.
+
+- URL: https://horoscopetools.com/guides/pluto-in-second-house/
+- Production page/body: loaded and checked.
+- Sitemap: after a stale first response, changed `site/_headers` so `/sitemap.xml` revalidates; the ordinary sitemap URL returned 256 entries after one refresh and includes the new URL with `<lastmod>2026-12-28</lastmod>`.
+- Contextual body links: verified from `/guides/2nd-house-astrology/` and `/guides/pluto-sign/`.
+- Deployments: GitHub Actions runs 52192905044 (article, graphic, inlinks) and 52193318981 (sitemap cache revalidation) both succeeded.
+- Exact first-online timestamp: unavailable in the deployment evidence.
+- Real-phone cellular check: not performed in this session.
+- Audit: `outputs/2026-12-28-pluto-second-audit.md`.
+
