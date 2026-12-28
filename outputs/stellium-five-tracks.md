@@ -401,3 +401,13 @@ No new article was published in this run. The owner confirmed the previous Moon 
 5. **Visual:** created an original Jupiter / shared-project illustration and embedded it with descriptive alt text.
 6. **GSC:** current Search Console access is unavailable to this session; no fresh indexing, clicks or average-position values are claimed.
 7. **Deployment:** page and queue updates are in the 2026-12-26 publishing commit; mark the page published only after production HTTP, body, sitemap and both contextual body links are verified.
+
+# 2026-12-28 — HoroscopeTools daily work
+
+1. **Interface:** published the Pluto in the Second House worksheet with a responsive horizontal-scroll table and an original Pluto/resource-check SVG; the worksheet separates observable resource events, actual control, change noticed, symbolic reading, unknowns, and boundaries.
+2. **Competitor method:** the approved queue did not require a fresh per-keyword Google top-ten review. No competitor copy was used.
+3. **Material bank:** used the owner-supplied US 12-month average monthly-search figure and low-competition label for `pluto in second house`; no independent volume or difficulty estimate.
+4. **Independent answer:** the page distinguishes second-house resources from a prediction about wealth, and Pluto symbolism from evidence of a personal event; it does not invent chart positions or promise outcomes.
+5. **Visual:** added an original topic-specific graphic with descriptive alt text.
+6. **Deployment and indexing path:** Actions 52192905044 and 52193318981 succeeded. The page loaded, and the live sitemap returned 256 entries including the new URL after one refresh. The first sitemap response was stale; `site/_headers` now requests revalidation. Two contextual body links were verified from the second-house overview and Pluto-sign guide.
+7. **Checks not completed:** no real-phone cellular viewport test or current PageSpeed/Core Web Vitals result was captured. Exact first-online timestamp is unavailable in deployment evidence. See `outputs/2026-12-28-pluto-second-audit.md`.
