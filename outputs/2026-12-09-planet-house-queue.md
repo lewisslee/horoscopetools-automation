@@ -59,7 +59,7 @@ Owner supplied US 12-month average monthly searches and low competition on 2026-
 1. 880 — venus in fifth house — published 2026-12-25 — https://horoscopetools.com/guides/venus-in-fifth-house/
 2. 720 — jupiter in eleventh house — published and live verified 2026-12-26 — https://horoscopetools.com/guides/jupiter-in-eleventh-house/
 3. 720 — pluto in second house — published and live verified 2026-12-28 — https://horoscopetools.com/guides/pluto-in-second-house/
-4. 590 — sun in sixth house — queued; sun in 6th house is the same intent, not a separate page
+4. 590 — sun in sixth house — published; https://horoscopetools.com/guides/sun-in-sixth-house/ — deployed and live verified 2026-12-29 Tokyo; exact first-online timestamp unavailable; sun in 6th house treated as the same intent
 5. 390 — neptune in seventh house — queued
 6. 70 — saturn in ninth house — queued
 7. 70 — uranus in third house — queued
@@ -82,3 +82,11 @@ Published the next queued term, `pluto in second house`, using the owner-supplie
 - Real-phone cellular check: not performed in this session.
 - Audit: `outputs/2026-12-28-pluto-second-audit.md`.
 
+
+## 2026-12-29 — Sun in the Sixth House published
+
+- URL: https://horoscopetools.com/guides/sun-in-sixth-house/.
+- Owner-supplied volume: US 12-month average monthly searches 590; low competition; supplied 2026-12-25. The spelling variant `sun in 6th house` is one intent.
+- Live sitemap was read before drafting: 256 entries; neither `/guides/sun-in-sixth-house/` nor a `sun-in-6th-house` URL was present. Existing sixth-house and Sun/Moon/Rising guides were reviewed for overlap.
+- Worksheet has six distinct fields: birth-record confidence, displayed Sun placement, chosen purpose, observed routine, conditions/support, and interpretation boundary. The article states the site's Equal House method and does not give invented placements.
+- Audit record: `outputs/2026-12-29-sun-sixth-audit.md`. Production page opened and body checked in Chrome; fresh production sitemap showed 257 entries including the canonical URL with lastmod 2026-12-29; two contextual body links were verified. GitHub Actions run 52414096162 (run 225) succeeded. Exact first-online timestamp and exact HTTP status were not exposed by the captured browser evidence.

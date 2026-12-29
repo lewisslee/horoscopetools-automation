@@ -411,3 +411,24 @@ No new article was published in this run. The owner confirmed the previous Moon 
 5. **Visual:** added an original topic-specific graphic with descriptive alt text.
 6. **Deployment and indexing path:** Actions 52192905044 and 52193318981 succeeded. The page loaded, and the live sitemap returned 256 entries including the new URL after one refresh. The first sitemap response was stale; `site/_headers` now requests revalidation. Two contextual body links were verified from the second-house overview and Pluto-sign guide.
 7. **Checks not completed:** no real-phone cellular viewport test or current PageSpeed/Core Web Vitals result was captured. Exact first-online timestamp is unavailable in deployment evidence. See `outputs/2026-12-28-pluto-second-audit.md`.
+
+
+# 2026-12-29 — Sun in the Sixth House
+
+1. **Interface:** added a responsive, copyable six-column worksheet separating the birth record, displayed placement, chosen purpose, observed routine, real conditions, and interpretation boundary; the table scrolls horizontally on narrow screens.
+2. **Competitor constraint:** retained the fixed benchmark set (astro-charts.com / exploreastrology.co.uk / alabe.com); no competitor text or ranking claim was used.
+3. **Material bank:** used the owner-approved `sun in sixth house` term (US 12-month average monthly searches 590, low competition, supplied 2026-12-25). `sun in 6th house` is treated as the same intent. The live sitemap was checked before drafting; no matching dedicated URL was present.
+4. **Question/answer:** the first answer defines the placement and its boundary; the checklist distinguishes symbolic purpose from observed routine, support and real-world evidence.
+5. **Visual:** created and embedded original `site/assets/sun-sixth-house-checklist.svg` with descriptive alt text. No video publication is claimed.
+6. **Deployment and indexing path:** production HTTP/body, refreshed sitemap, and two contextual inlinks are to be recorded after deployment verification.
+7. **Checks not completed at source stage:** current LCP/CLS/INP, contrast instrument test, real-phone cellular viewport, and exact first-online timestamp require post-deploy evidence; see `outputs/2026-12-29-sun-sixth-audit.md`.
+
+
+## 2026-12-29 — Sun in the Sixth House
+
+1. **Interface:** published an answer-first, responsive checklist page with six fields and per-field completion/error guidance; narrow-screen layout is in source.
+2. **Competitor observation:** kept the fixed comparison set (astro-charts.com, exploreastrology.co.uk, alabe.com); no fresh SERP audit was run because per-term top-ten review is not a release gate for this cluster.
+3. **Material bank:** used the owner-supplied US monthly-search figure 590 and recorded “sun in 6th house” as the same intent; live sitemap check found no prior dedicated URL before drafting.
+4. **Independent answer:** the page directly answers what Sun in the sixth house means, then separates symbolic purpose from observed routines and practical conditions. It states the site's Equal House method and contains no invented chart placements.
+5. **Visual:** created and embedded the original checklist SVG at `site/assets/sun-sixth-house-checklist.svg`.
+6. **Release evidence:** GitHub Actions run 52414096162 succeeded; Chrome opened the production page; the refreshed sitemap showed 257 entries and the new URL; two contextual body links were verified from the sixth-house guide and Big Three guide. Exact first-online timestamp/status code, PageSpeed values, and a real-phone cellular check were not captured.
