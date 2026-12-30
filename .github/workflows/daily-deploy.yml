@@ -51,7 +51,7 @@ jobs:
       - name: 核对产物数量
         run: |
           set -euo pipefail
-          DAILY=$(find build/horoscope -name index.html | wc -l)
+          DAILY=$(find build/horoscope -path "*/daily/index.html" | wc -l)
           COMPAT=$(find build/compatibility -name index.html | wc -l)
           SIGNS=$(find build/zodiac-signs -name index.html | wc -l)
           URLS=$(grep -c '<loc>' build/sitemap.xml)
