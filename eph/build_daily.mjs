@@ -291,7 +291,7 @@ ${JSON.stringify(ld, null, 2)}
       <a href="/horoscope/${slug}/daily/">${sign} Today</a>
       <a href="/zodiac-signs/${slug}/">${sign} Profile</a>
       <a href="/zodiac-signs/">All Horoscopes</a>
-      <a href="/horoscope/2027/">2027 Horoscope</a></div>
+      <a href="/horoscope/2027/#${slug}">2027 Horoscope</a></div>
   </div>
   <div class="wrap copy">© 2026 HoroscopeTools · Made for people, not for ad networks.</div>
 <nav aria-label="Site information"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a></nav></footer>
