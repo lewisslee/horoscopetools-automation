@@ -432,3 +432,14 @@ No new article was published in this run. The owner confirmed the previous Moon 
 4. **Independent answer:** the page directly answers what Sun in the sixth house means, then separates symbolic purpose from observed routines and practical conditions. It states the site's Equal House method and contains no invented chart placements.
 5. **Visual:** created and embedded the original checklist SVG at `site/assets/sun-sixth-house-checklist.svg`.
 6. **Release evidence:** GitHub Actions run 52414096162 succeeded; Chrome opened the production page; the refreshed sitemap showed 257 entries and the new URL; two contextual body links were verified from the sixth-house guide and Big Three guide. Exact first-online timestamp/status code, PageSpeed values, and a real-phone cellular check were not captured.
+
+
+# 2026-12-30 — Neptune in the Seventh House
+
+1. **Interface:** published a responsive six-column worksheet separating chart wording/confidence, carried hope, proposed terms, quoted acceptance, observed follow-through, and a controllable question or limit. Every field has fill guidance and an error consequence; original checklist SVG has descriptive alt text.
+2. **Competitor observation:** retained the fixed benchmark set (astro-charts.com, exploreastrology.co.uk, alabe.com); the approved queue does not require a fresh top-ten audit for this term.
+3. **Material bank:** owner-supplied US 12-month average monthly searches 390 and low-competition label; no independent volume estimate.
+4. **Independent answer:** the page distinguishes relationship ideals from accepted agreements and observable actions, and does not predict partnership or infer another person's intent. It states the site's Equal House-only method.
+5. **Visual:** original Neptune checklist SVG added and embedded.
+6. **Production evidence:** Actions run 52718979150 succeeded; the page rendered in Chrome; live sitemap showed 258 URLs including the canonical page with lastmod 2026-12-30; two contextual body links were verified in Neptune-sign and seventh-house guides. Exact HTTP status and exact first-online timestamp were not captured.
+7. **Audit limits:** PageSpeed Insights mobile report remained loading when checked; no LCP/CLS/INP values recorded. Contrast and real-phone cellular viewport were not measured. Full record: `outputs/2026-12-30-neptune-seventh-audit.md`.
