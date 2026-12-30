@@ -25,6 +25,8 @@ for first, second in itertools.combinations(SIGNS, 2):
     PAGES.append((f"/compatibility/{first}-{second}/", "0.6", "monthly"))
 PAGES.append(("/natal-chart", "0.9", "monthly"))
 PAGES.append(("/guides/chiron-in-sagittarius/", "0.7", "monthly"))
+PAGES.append(("/horoscope/2027/", "0.8", "yearly"))
+PAGES.append(("/numerology/personal-year-2027/", "0.8", "yearly"))
 
 for collection in ("guides", "stellium", "composite-chart", "saturn-return-meaning", "lilith-placement", "north-node-sign", "chiron-placement", "north-node", "north-node-calculator"):
     collection_root = os.path.join(ROOT, collection)
@@ -81,7 +83,7 @@ def latest_source_date(paths, loc):
 
 def source_paths(loc):
     """Return tracked source inputs for a static/generated route; dynamic pages use BUILD_DATE."""
-    if loc.startswith("/horoscope/") or loc.startswith("/compatibility/"):
+    if loc.startswith("/horoscope/") or loc == "/numerology/personal-year-2027/" or loc.startswith("/compatibility/"):
         return None
     if loc == "/guides/":
         return ["gen/build_guides.mjs", "site/guides"]

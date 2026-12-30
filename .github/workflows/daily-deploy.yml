@@ -94,7 +94,8 @@ jobs:
                    /guides/do-retrograde-planets-count-in-a-stellium/ \
                    /guides/stellium-equal-vs-whole-sign-houses/ \
                    /guides/north-node-stellium-count/ \
-                   /guides/stellium-conjunction-chain-orb/; do
+                   /guides/stellium-conjunction-chain-orb/ \
+                   /horoscope/2027/ /numerology/personal-year-2027/; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "https://horoscopetools.com$u")
             echo "  $code  $u"
             [ "$code" = "200" ] || { echo "❌ $u 返回 $code"; exit 1; }
