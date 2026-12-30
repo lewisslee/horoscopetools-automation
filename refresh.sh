@@ -89,7 +89,7 @@ for path in /horoscope/2027/ /numerology/personal-year-2027/; do
   if ! grep -Fq "<loc>https://horoscopetools.com$path</loc>" "$BUILD/sitemap.xml"; then
     echo "❌ sitemap 缺少 $path"; exit 1
   fi
-  if ! grep -F "<loc>https://horoscopetools.com$path</loc>" "$BUILD/sitemap.xml" | grep -Fq "<lastmod>$DAY</lastmod>"; then
+  if ! grep -A1 -F "<loc>https://horoscopetools.com$path</loc>" "$BUILD/sitemap.xml" | grep -Fq "<lastmod>$DAY</lastmod>"; then
     echo "❌ $path 的 sitemap lastmod 不是构建日 $DAY"; exit 1
   fi
 done
