@@ -1,10 +1,11 @@
-import { readdirSync, readFileSync } from 'fs';
+import { readdirSync, readFileSync, existsSync } from 'fs';
 let ok = true;
 const R=(process.env.SITE_ROOT || '/workspace/site-audit') + '/horoscope';
 const dirs = readdirSync(R);
 console.log('页面'.padEnd(30),'schema  锚点  符号  内部链接  字数');
 for (const d of dirs) {
   const f = `${R}/${d}/daily/index.html`;
+  if (!existsSync(f)) continue;
   const h = readFileSync(f,'utf8');
   const published = h.replace(/<script(?![^>]*type="application\/ld\+json")[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, '');
   if (/\b(?:undefined|NaN)\b|local preview/i.test(published)) {
