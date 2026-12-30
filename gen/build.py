@@ -375,7 +375,7 @@ def build_page(s, c):
       <a href="/#sun">Sun Sign</a><a href="/#tarot">Daily Tarot</a></div>
     <div class="foot-col"><h4>Zodiac</h4>
       <a href="/zodiac-signs/">All 12 Signs</a>
-      <a href="/horoscope/2027/">2027 Horoscope</a>
+      <a href="/horoscope/2027/#{s['slug']}">2027 Horoscope</a>
       <a href="/zodiac-signs/aries/">Aries</a><a href="/zodiac-signs/libra/">Libra</a>
       <a href="/zodiac-signs/scorpio/">Scorpio</a></div>
     <div class="foot-col"><h4>Learn</h4>
