@@ -443,3 +443,12 @@ No new article was published in this run. The owner confirmed the previous Moon 
 5. **Visual:** original Neptune checklist SVG added and embedded.
 6. **Production evidence:** Actions run 52718979150 succeeded; the page rendered in Chrome; live sitemap showed 258 URLs including the canonical page with lastmod 2026-12-30; two contextual body links were verified in Neptune-sign and seventh-house guides. Exact HTTP status and exact first-online timestamp were not captured.
 7. **Audit limits:** PageSpeed Insights mobile report remained loading when checked; no LCP/CLS/INP values recorded. Contrast and real-phone cellular viewport were not measured. Full record: `outputs/2026-12-30-neptune-seventh-audit.md`.
+
+
+## 2026-12-30 — GSC follow-up
+
+GSC was opened directly in the signed-in Chrome session for `sc-domain:horoscopetools.com`: indexing report last updated 2026/12/25 showed 156 indexed and 172 not indexed (34 alternate canonical, 26 redirects, 100 discovered/not indexed, 12 crawled/not indexed). The 7-day performance report covered 2026/12/22–2026/12/28 with 0 clicks, 4 impressions, 0% CTR, and average position 50.8. These report dates do not cover the full recently published batch through Dec 29 or today's Neptune page. No batch-effect or causal conclusion is made. See `outputs/2026-12-30-gsc-check.md`.
+
+## 2026-12-30 — Neptune audit update
+
+PageSpeed Insights mobile Lighthouse lab: LCP 0.8 s, CLS 0, FCP 0.8 s, TBT 0 ms; score 100 for performance, accessibility, best practices and SEO. CrUX field data returned “no data”; Lighthouse lab does not provide INP. Contrast and real-phone cellular viewport were not measured. See `outputs/2026-12-30-neptune-seventh-audit.md`.
