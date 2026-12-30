@@ -25,6 +25,8 @@ for first, second in itertools.combinations(SIGNS, 2):
     PAGES.append((f"/compatibility/{first}-{second}/", "0.6", "monthly"))
 PAGES.append(("/natal-chart", "0.9", "monthly"))
 PAGES.append(("/guides/chiron-in-sagittarius/", "0.7", "monthly"))
+PAGES.append(("/horoscope/2027/", "0.8", "yearly"))
+PAGES.append(("/numerology/personal-year-2027/", "0.8", "yearly"))
 
 for collection in ("guides", "stellium", "composite-chart", "saturn-return-meaning", "lilith-placement", "north-node-sign", "chiron-placement", "north-node", "north-node-calculator"):
     collection_root = os.path.join(ROOT, collection)
