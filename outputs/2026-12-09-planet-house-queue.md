@@ -102,3 +102,8 @@ Published the next queued term, `pluto in second house`, using the owner-supplie
 - Production article rendered in Chrome; live sitemap showed 258 records and the canonical URL with lastmod 2026-12-30. Two contextual body links were verified from Neptune-sign and seventh-house guides.
 - Exact HTTP status was not captured; Core Web Vitals report remained loading when checked; contrast and real-phone cellular viewport were not measured.
 - Audit: `outputs/2026-12-30-neptune-seventh-audit.md`.
+
+
+## 2026-12-30 — GSC snapshot
+
+Read directly in the signed-in Chrome GSC property `sc-domain:horoscopetools.com`. Indexing report last updated 2026/12/25: 156 indexed, 172 not indexed (34 alternate canonical, 26 redirects, 100 discovered/not indexed, 12 crawled/not indexed). Performance 7-day window 2026/12/22–2026/12/28: 0 clicks, 4 impressions, 0% CTR, average position 50.8; report said updated about five hours earlier. These dates do not cover the complete batch through 2026-12-29 or the Neptune page deployed today, so no batch impact or causal claim is made. Older Dec 4 baseline is not a matched-period comparison. Full capture: `outputs/2026-12-30-gsc-check.md`.
