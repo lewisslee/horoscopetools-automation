@@ -81,6 +81,19 @@ if [ "$LASTMOD" -ne "$URLS" ]; then
   echo "❌ sitemap lastmod 数量 $LASTMOD 与 URL 数 $URLS 不一致，终止部署。"
   exit 1
 fi
+for path in /horoscope/2027/ /numerology/personal-year-2027/; do
+  file="$BUILD${path}index.html"
+  if [ ! -f "$file" ]; then
+    echo "❌ 缺少页面产物：$file"; exit 1
+  fi
+  if ! grep -Fq "<loc>https://horoscopetools.com$path</loc>" "$BUILD/sitemap.xml"; then
+    echo "❌ sitemap 缺少 $path"; exit 1
+  fi
+  if ! grep -F "<loc>https://horoscopetools.com$path</loc>" "$BUILD/sitemap.xml" | grep -Fq "<lastmod>$DAY</lastmod>"; then
+    echo "❌ $path 的 sitemap lastmod 不是构建日 $DAY"; exit 1
+  fi
+done
+
 DAILY=$(find "$BUILD/horoscope" -name index.html | wc -l)
 COMPAT=$(find "$BUILD/compatibility" -name index.html | wc -l)
 SIGNS=$(find "$BUILD/zodiac-signs" -name index.html | wc -l)
