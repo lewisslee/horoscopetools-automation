@@ -19,7 +19,7 @@
   | Item | Result | Evidence |
   |---|---|---|
   | Open / HTTPS / response | Page rendered successfully in Chrome on the canonical path; exact response code not captured. | Production Chrome tab; Actions run 52718979150 deployment succeeded. |
-  | Core Web Vitals | PageSpeed Insights mobile report was started at 18:15:38 Tokyo and was still showing loading at the captured check; LCP, CLS and INP are not reported here. | PageSpeed Insights report: https://pagespeed.web.dev/analysis/https-horoscopetools-com-guides-neptune-in-seventh-house/ldhkwonvnx21e4xjna6vev?form_factor=mobile |
-  | Accessibility | Semantic heading structure, table column headers, scroll-region label and descriptive image alt text confirmed in rendered accessibility tree; contrast was not measured. | Chrome accessibility tree for the production page. |
+  | Core Web Vitals | PageSpeed Insights mobile lab: LCP 0.8 s, CLS 0, FCP 0.8 s, TBT 0 ms; performance score 100. Field data says no data; lab does not provide INP. | PageSpeed Insights report captured 2026-12-30 18:15 Tokyo: https://pagespeed.web.dev/analysis/https-horoscopetools-com-guides-neptune-in-seventh-house/ldhkwonvnx21e4xjna6vev?form_factor=mobile |
+  | Accessibility | Lighthouse accessibility score 100; semantic headings, table column headers, scroll-region label, and descriptive image alt text confirmed. Manual contrast and real-phone review were not performed. | PageSpeed Insights mobile report above and Chrome accessibility tree. |
   | SEO basics | Title, description, canonical and H1 are present; URL is in live sitemap; two contextual body links verified. | Rendered source/page, live `/sitemap.xml`, and the two linked production guides. |
 - Real phone on cellular data: not tested in this session; no device emulation is claimed.
