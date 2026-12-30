@@ -94,7 +94,7 @@ for path in /horoscope/2027/ /numerology/personal-year-2027/; do
   fi
 done
 
-DAILY=$(find "$BUILD/horoscope" -name index.html | wc -l)
+DAILY=$(find "$BUILD/horoscope" -path "*/daily/index.html" | wc -l)
 COMPAT=$(find "$BUILD/compatibility" -name index.html | wc -l)
 SIGNS=$(find "$BUILD/zodiac-signs" -name index.html | wc -l)
 echo "   daily: $DAILY · compatibility: $COMPAT · zodiac-signs: $SIGNS"
