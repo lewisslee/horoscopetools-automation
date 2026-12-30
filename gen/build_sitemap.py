@@ -83,7 +83,7 @@ def latest_source_date(paths, loc):
 
 def source_paths(loc):
     """Return tracked source inputs for a static/generated route; dynamic pages use BUILD_DATE."""
-    if loc.startswith("/horoscope/") or loc.startswith("/compatibility/"):
+    if loc.startswith("/horoscope/") or loc == "/numerology/personal-year-2027/" or loc.startswith("/compatibility/"):
         return None
     if loc == "/guides/":
         return ["gen/build_guides.mjs", "site/guides"]
