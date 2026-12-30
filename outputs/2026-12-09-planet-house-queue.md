@@ -90,3 +90,15 @@ Published the next queued term, `pluto in second house`, using the owner-supplie
 - Live sitemap was read before drafting: 256 entries; neither `/guides/sun-in-sixth-house/` nor a `sun-in-6th-house` URL was present. Existing sixth-house and Sun/Moon/Rising guides were reviewed for overlap.
 - Worksheet has six distinct fields: birth-record confidence, displayed Sun placement, chosen purpose, observed routine, conditions/support, and interpretation boundary. The article states the site's Equal House method and does not give invented placements.
 - Audit record: `outputs/2026-12-29-sun-sixth-audit.md`. Production page opened and body checked in Chrome; fresh production sitemap showed 257 entries including the canonical URL with lastmod 2026-12-29; two contextual body links were verified. GitHub Actions run 52414096162 (run 225) succeeded. Exact first-online timestamp and exact HTTP status were not exposed by the captured browser evidence.
+
+
+## 2026-12-30 — Neptune in the Seventh House published
+
+- URL: https://horoscopetools.com/guides/neptune-in-seventh-house/.
+- Owner-supplied volume: US 12-month average monthly searches 390, low competition; no volume/KD estimate was made.
+- Before drafting, the live sitemap lacked the dedicated URL and direct navigation showed Page Not Found; related Neptune-sign, seventh-house and Neptune-first pages were checked.
+- Published an answer-first, Equal House-only worksheet with six fields focused on hopes, proposed terms, explicit acceptance, observed follow-through, and controllable questions/limits. No chart values were invented. Added original SVG.
+- Actions run 52718979150 succeeded; production deployment completed at 18:14:20 Tokyo. Exact first-online timestamp unavailable.
+- Production article rendered in Chrome; live sitemap showed 258 records and the canonical URL with lastmod 2026-12-30. Two contextual body links were verified from Neptune-sign and seventh-house guides.
+- Exact HTTP status was not captured; Core Web Vitals report remained loading when checked; contrast and real-phone cellular viewport were not measured.
+- Audit: `outputs/2026-12-30-neptune-seventh-audit.md`.
