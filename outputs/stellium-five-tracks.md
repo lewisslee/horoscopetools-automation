@@ -452,3 +452,14 @@ GSC was opened directly in the signed-in Chrome session for `sc-domain:horoscope
 ## 2026-12-30 — Neptune audit update
 
 PageSpeed Insights mobile Lighthouse lab: LCP 0.8 s, CLS 0, FCP 0.8 s, TBT 0 ms; score 100 for performance, accessibility, best practices and SEO. CrUX field data returned “no data”; Lighthouse lab does not provide INP. Contrast and real-phone cellular viewport were not measured. See `outputs/2026-12-30-neptune-seventh-audit.md`.
+
+
+# 2026-12-31 — Saturn in the Ninth House
+
+1. **Interface:** published a responsive eight-column worksheet separating the practical horizon, actual rule, evidence, cost of waiting, study cadence, observable milestone, review trigger, and chart confidence. Each field includes a fill rule and the consequence of a bad entry.
+2. **Competitor observation:** the fixed comparison set remains astro-charts.com, exploreastrology.co.uk, and alabe.com. No fresh top-ten audit was a gate for this approved planet-house queue item.
+3. **Material bank:** owner supplied the US 12-month average monthly-search figure 70 and low-competition label on 2026-12-25; neither was estimated independently. The live sitemap lacked a dedicated target URL before drafting; ninth-house and Saturn sign pages were read for overlap.
+4. **Independent answer:** the page says Saturn in the ninth house can be used as a reflection prompt about limits and steady practice, not proof that learning, travel or faith will be blocked. It states that the site uses Equal House only and includes no invented chart placement.
+5. **Visual:** added and embedded original `saturn-ninth-review-map.svg` with descriptive alt text.
+6. **Production evidence:** Actions run 52867680737 succeeded. Chrome rendered the production article and SVG; live sitemap contains the canonical URL; contextual body links were verified from the ninth-house overview and Saturn sign guide. Exact HTTP status and exact first-online timestamp were not captured.
+7. **Audit limits:** numeric CWV values, color contrast and real-phone cellular viewport were not obtained. Full record: `outputs/2026-12-31-saturn-ninth-audit.md`.
