@@ -60,8 +60,8 @@ Owner supplied US 12-month average monthly searches and low competition on 2026-
 2. 720 — jupiter in eleventh house — published and live verified 2026-12-26 — https://horoscopetools.com/guides/jupiter-in-eleventh-house/
 3. 720 — pluto in second house — published and live verified 2026-12-28 — https://horoscopetools.com/guides/pluto-in-second-house/
 4. 590 — sun in sixth house — published; https://horoscopetools.com/guides/sun-in-sixth-house/ — deployed and live verified 2026-12-29 Tokyo; exact first-online timestamp unavailable; sun in 6th house treated as the same intent
-5. 390 — neptune in seventh house — queued
-6. 70 — saturn in ninth house — queued
+5. 390 — neptune in seventh house — published and live verified 2026-12-30 — https://horoscopetools.com/guides/neptune-in-seventh-house/
+6. 70 — saturn in ninth house — published and live verified 2026-12-31 Tokyo — https://horoscopetools.com/guides/saturn-in-ninth-house/ — Actions run 52867680737 succeeded; exact first-online timestamp unavailable.
 7. 70 — uranus in third house — queued
 8. 40 — mars in ninth house — queued
 9. 40 — mercury in fourth house — queued
@@ -107,3 +107,15 @@ Published the next queued term, `pluto in second house`, using the owner-supplie
 ## 2026-12-30 — GSC snapshot
 
 Read directly in the signed-in Chrome GSC property `sc-domain:horoscopetools.com`. Indexing report last updated 2026/12/25: 156 indexed, 172 not indexed (34 alternate canonical, 26 redirects, 100 discovered/not indexed, 12 crawled/not indexed). Performance 7-day window 2026/12/22–2026/12/28: 0 clicks, 4 impressions, 0% CTR, average position 50.8; report said updated about five hours earlier. These dates do not cover the complete batch through 2026-12-29 or the Neptune page deployed today, so no batch impact or causal claim is made. Older Dec 4 baseline is not a matched-period comparison. Full capture: `outputs/2026-12-30-gsc-check.md`.
+
+
+## 2026-12-31 — Saturn in the Ninth House published
+
+- URL: https://horoscopetools.com/guides/saturn-in-ninth-house/.
+- Owner-supplied queue figure: US 12-month average monthly searches 70 and low competition, supplied 2026-12-25; no independent volume estimate.
+- Before drafting, opened live sitemap and confirmed no dedicated Saturn-in-ninth-house URL. Read the existing ninth-house overview and Saturn sign guide; no duplicate dedicated intent.
+- Published one answer-first, Equal House-only worksheet. Its eight columns are Horizon in question, Rule source, Rule evidence, Cost of delay, Chosen cadence, Observable milestone, Review signal, and Chart confidence. Every column gives a fill rule and error consequence; no chart placements were invented. Added original SVG.
+- Actions run 52867680737 completed successfully; run started 2026-12-31 00:07:23 UTC and completed 00:07:53 UTC (Tokyo time). Exact first-online timestamp was not captured.
+- Chrome rendered the production article and SVG. The live sitemap showed the canonical page with lastmod 2026-12-31. Contextual body links were verified on `/guides/9th-house-astrology/` and `/guides/saturn-sign/`.
+- Four-row audit: page rendered; exact HTTP response code not captured. CWV values not obtained. Source-level accessibility checks: one H1, table column scopes and image alt are present; contrast and real-phone cellular viewport were not measured. SEO metadata and sitemap entry were verified.
+- Audit: `outputs/2026-12-31-saturn-ninth-audit.md`.
