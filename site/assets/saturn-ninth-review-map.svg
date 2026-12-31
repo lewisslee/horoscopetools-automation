@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">Saturn in the ninth house: separate limits from learning practice</title>
+<desc id="desc">Three connected cards show a verified requirement, a repeatable learning practice, and an evidence-based review point.</desc>
+<rect width="960" height="300" rx="22" fill="#f8faff"/>
+<g font-family="Georgia,serif" fill="#243047">
+<rect x="35" y="55" width="260" height="190" rx="16" fill="#fff" stroke="#9eb2d2" stroke-width="2"/>
+<circle cx="165" cy="100" r="24" fill="#e9effa"/><path d="M165 84v32m-15-20h30" stroke="#4668a1" stroke-width="4" stroke-linecap="round"/>
+<text x="165" y="154" text-anchor="middle" font-size="24">Verify the gate</text><text x="165" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#526078">Who set the rule?</text><text x="165" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#526078">What evidence supports it?</text>
+<rect x="350" y="55" width="260" height="190" rx="16" fill="#fff" stroke="#9eb2d2" stroke-width="2"/>
+<circle cx="480" cy="100" r="24" fill="#e9effa"/><path d="M468 105c8-13 16-13 24 0m-26 7h28" fill="none" stroke="#4668a1" stroke-width="4" stroke-linecap="round"/>
+<text x="480" y="154" text-anchor="middle" font-size="24">Choose a cadence</text><text x="480" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#526078">Make practice repeatable</text><text x="480" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#526078">Keep it within your capacity</text>
+<rect x="665" y="55" width="260" height="190" rx="16" fill="#fff" stroke="#9eb2d2" stroke-width="2"/>
+<circle cx="795" cy="100" r="24" fill="#e9effa"/><path d="M783 99l8 8 17-19" fill="none" stroke="#4668a1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="795" y="154" text-anchor="middle" font-size="24">Review evidence</text><text x="795" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#526078">Name a visible milestone</text><text x="795" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#526078">Revise when facts change</text>
+</g>
+<g stroke="#4668a1" stroke-width="3" fill="none" stroke-linecap="round"><path d="M302 150h38m-9-8 9 8-9 8"/><path d="M617 150h38m-9-8 9 8-9 8"/></g>
+</svg>
