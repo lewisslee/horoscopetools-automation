@@ -62,7 +62,7 @@ Owner supplied US 12-month average monthly searches and low competition on 2026-
 4. 590 — sun in sixth house — published; https://horoscopetools.com/guides/sun-in-sixth-house/ — deployed and live verified 2026-12-29 Tokyo; exact first-online timestamp unavailable; sun in 6th house treated as the same intent
 5. 390 — neptune in seventh house — published and live verified 2026-12-30 — https://horoscopetools.com/guides/neptune-in-seventh-house/
 6. 70 — saturn in ninth house — published and live verified 2026-12-31 Tokyo — https://horoscopetools.com/guides/saturn-in-ninth-house/ — Actions run 52867680737 succeeded; exact first-online timestamp unavailable.
-7. 70 — uranus in third house — queued
+7. 70 — uranus in third house — published 2027-01-01 Tokyo — https://horoscopetools.com/guides/uranus-in-third-house/ — Actions run 53059986451 succeeded; live page, sitemap lastmod, and two contextual body links verified; exact first-online timestamp unavailable.
 8. 40 — mars in ninth house — queued
 9. 40 — mercury in fourth house — queued
 
@@ -119,3 +119,14 @@ Read directly in the signed-in Chrome GSC property `sc-domain:horoscopetools.com
 - Chrome rendered the production article and SVG. The live sitemap showed the canonical page with lastmod 2026-12-31. Contextual body links were verified on `/guides/9th-house-astrology/` and `/guides/saturn-sign/`.
 - Four-row audit: page rendered; exact HTTP response code not captured. CWV values not obtained. Source-level accessibility checks: one H1, table column scopes and image alt are present; contrast and real-phone cellular viewport were not measured. SEO metadata and sitemap entry were verified.
 - Audit: `outputs/2026-12-31-saturn-ninth-audit.md`.
+
+
+## 2027-01-01 — Uranus in the Third House published
+
+- Owner-supplied US 12-month average monthly searches: 70; low competition; supplied 2026-12-25. No independent volume estimate.
+- Before drafting, the live sitemap had no dedicated target URL and direct navigation showed Page Not Found. Read the Uranus first-house guide, Uranus sign guide, third-house overview, and Mars/Mercury third-house pages to check for overlap.
+- Published an answer-first Equal House worksheet focused on distinguishing novelty from usefulness in an everyday routine. Its seven unique fields are Starting routine, New signal, Reversible test, Audience and context, Observable result, Keep/revise/undo, and Chart confidence. Every field includes fill guidance and an error consequence. No chart placements were invented.
+- Original graphic: `/assets/uranus-third-house-change-check.svg`, with descriptive alt text.
+- PR #5 was squash-merged as `2fe2885147cf563c1590c8fa1014c60c6b5bb58e`; Actions run 53059986451 succeeded.
+- Chrome rendered the production guide and graphic. The live sitemap contains the canonical URL with `<lastmod>2027-01-01</lastmod>`. Contextual body links were verified on `/guides/3rd-house-astrology/` and `/guides/uranus-sign/`.
+- Exact first-online timestamp and numeric HTTP response code were not captured. CWV values and real-phone cellular viewport were not obtained. See `outputs/2027-01-01-uranus-third-audit.md`.
