@@ -463,3 +463,14 @@ PageSpeed Insights mobile Lighthouse lab: LCP 0.8 s, CLS 0, FCP 0.8 s, TBT 0 ms;
 5. **Visual:** added and embedded original `saturn-ninth-review-map.svg` with descriptive alt text.
 6. **Production evidence:** Actions run 52867680737 succeeded. Chrome rendered the production article and SVG; live sitemap contains the canonical URL; contextual body links were verified from the ninth-house overview and Saturn sign guide. Exact HTTP status and exact first-online timestamp were not captured.
 7. **Audit limits:** numeric CWV values, color contrast and real-phone cellular viewport were not obtained. Full record: `outputs/2026-12-31-saturn-ninth-audit.md`.
+
+
+# 2027-01-02 — Mars in the Ninth House
+
+1. **Interface:** published a distinct seven-column copyable belief-and-action worksheet. Each column explains how to fill it and what an incorrect entry can distort; the table design is not reused from the prior guides.
+2. **Competitor observation:** fixed comparison set remains astro-charts.com, exploreastrology.co.uk and alabe.com. A new top-ten audit was not a gate for this approved queue item.
+3. **Material bank:** owner-supplied US average monthly search figure 40 and low-competition label; no independent volume estimate. Live sitemap had no dedicated target URL before drafting.
+4. **Independent answer:** the guide frames Mars in the ninth house as a symbolic reflection prompt about action when a belief, study or unfamiliar experience meets friction. It states Equal House only and makes no prediction or fabricated placement claim.
+5. **Visual:** original mars-ninth-learning-loop.svg added with descriptive alt text.
+6. **Production evidence:** PR #7 merged; Actions run 53221347001 succeeded. Chrome rendered the production page; sitemap contains the canonical URL with lastmod 2027-01-02; two contextual body links were verified on Mars sign and astrology houses guides.
+7. **Audit:** PSI mobile lab score 100 performance, accessibility and SEO; LCP 0.8 s, CLS 0, FCP 0.8 s, TBT 0 ms. CrUX returned no data; no lab INP value. Source contrast pairs were calculated; no physical-phone cellular viewport was tested. See outputs/2027-01-02-mars-ninth-audit.md.
