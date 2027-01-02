@@ -130,3 +130,15 @@ Read directly in the signed-in Chrome GSC property `sc-domain:horoscopetools.com
 - PR #5 was squash-merged as `2fe2885147cf563c1590c8fa1014c60c6b5bb58e`; Actions run 53059986451 succeeded.
 - Chrome rendered the production guide and graphic. The live sitemap contains the canonical URL with `<lastmod>2027-01-01</lastmod>`. Contextual body links were verified on `/guides/3rd-house-astrology/` and `/guides/uranus-sign/`.
 - Exact first-online timestamp and numeric HTTP response code were not captured. CWV values and real-phone cellular viewport were not obtained. See `outputs/2027-01-01-uranus-third-audit.md`.
+
+
+## 2027-01-02 — Mars in the Ninth House published
+
+- Queue order: next owner-supplied term was “mars in ninth house” (US 12-month average monthly searches 40; low competition). No volume estimate was added.
+- Before drafting, the live sitemap had no dedicated /guides/mars-in-ninth-house/ entry and the URL rendered the site's Page Not Found page. The existing ninth-house overview and Mars sign guide were reviewed for overlap.
+- Published one answer-first Equal House-only guide with a distinct seven-column copyable worksheet: experience that stretched my view, belief I brought into it, Mars response I noticed, fact or detail I checked, perspective I had not considered, question I would revise, and chart input record. Each field includes fill guidance and the consequence of an incorrect entry. No chart placements were invented.
+- Added the original /assets/mars-ninth-learning-loop.svg.
+- PR #7 was squash-merged as 33e975e2facc5ba536d48d7db7c06e34e0c8d940; Actions run 53221347001 completed successfully.
+- Chrome rendered the production canonical page. The live sitemap contains the canonical URL. Contextual body links were verified on /guides/mars-sign/ and /guides/astrology-houses/.
+- The browser view did not expose a numeric HTTP status or an exact first-online timestamp; sitemap lastmod is 2027-01-02. No physical-phone cellular viewport was tested.
+- Four-row audit: outputs/2027-01-02-mars-ninth-audit.md.
