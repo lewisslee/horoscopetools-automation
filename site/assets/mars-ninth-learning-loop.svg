@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">A learning loop for a ninth-house question</title>
+  <desc id="desc">Four connected steps: name a belief, notice a response, check a detail, and revise the question.</desc>
+  <rect width="960" height="230" rx="18" fill="#f8f7f1"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g fill="#fff" stroke="#ddd5c8" stroke-width="2">
+      <rect x="24" y="54" width="198" height="112" rx="14"/>
+      <rect x="270" y="54" width="198" height="112" rx="14"/>
+      <rect x="516" y="54" width="198" height="112" rx="14"/>
+      <rect x="762" y="54" width="174" height="112" rx="14"/>
+    </g>
+    <g fill="#8a4d2e" font-size="14" font-weight="700" letter-spacing="1">
+      <text x="123" y="87">STARTING IDEA</text>
+      <text x="369" y="87">OBSERVED RESPONSE</text>
+      <text x="615" y="87">CHECKED DETAIL</text>
+      <text x="849" y="87">NEXT QUESTION</text>
+    </g>
+    <g fill="#263348" font-size="17">
+      <text x="123" y="119">What did I believe?</text>
+      <text x="369" y="119">What did I do?</text>
+      <text x="615" y="119">What can I verify?</text>
+      <text x="849" y="119">What remains open?</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#8a4d2e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M230 110h28m-8-8 8 8-8 8"/>
+    <path d="M476 110h28m-8-8 8 8-8 8"/>
+    <path d="M722 110h28m-8-8 8 8-8 8"/>
+  </g>
+</svg>
